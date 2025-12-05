@@ -12,6 +12,7 @@ Compatible with: Airflow 3.0+
 from airflow import DAG
 from airflow.operators.python import PythonOperator
 from airflow.providers.postgres.hooks.postgres import PostgresHook
+from airflow.models import Variable
 from datetime import datetime, timedelta
 import requests
 import logging
@@ -21,16 +22,21 @@ from typing import List, Dict, Optional
 import time
 
 # API Configuration
-AIRNOW_API_KEY = "F4687AD3-CDE6-4EDB-8EC5-D757B3ED9E43"
+# AirNow API key should be set as Airflow Variable: 'airnow_api_key'
+# Set it via: airflow variables set airnow_api_key "YOUR_API_KEY"
 AIRNOW_BASE_URL = "https://www.airnowapi.org/aq/forecast/zipCode/"
 
-# Supabase Configuration (Optional - only if you want to hardcode credentials)
-# Leave these as None to use Airflow connection 'supabase_db' instead
-SUPABASE_HOST = None  # e.g., "db.xxxxxxxxxxxxx.supabase.co"
-SUPABASE_DATABASE = None  # Usually "postgres"
-SUPABASE_USER = None  # Usually "postgres"
-SUPABASE_PASSWORD = None  # Your Supabase password
-SUPABASE_PORT = None  # Usually 5432 or 6543
+# Supabase Configuration
+# All Supabase credentials should be configured via Airflow connection 'supabase_db'
+# Set it via Airflow UI: Admin > Connections > Add new connection
+# Connection ID: supabase_db
+# Connection Type: Postgres
+# Host: db.xxxxxxxxxxxxx.supabase.co
+# Schema: postgres
+# Login: postgres
+# Password: your_password
+# Port: 5432
+# Extra: {"sslmode": "require"}
 
 default_args = {
     'owner': 'airflow',
@@ -405,13 +411,21 @@ def fetch_airnow_data(zip_code: str, date: str, distance: int = 1) -> Optional[L
     Returns:
         List of dictionaries containing air quality data, or None if error
     """
+    # Get API key from Airflow Variables
+    try:
+        api_key = Variable.get('airnow_api_key')
+    except Exception as e:
+        logging.error(f"Failed to get AirNow API key from Airflow Variables: {str(e)}")
+        logging.error("Please set the API key: airflow variables set airnow_api_key 'YOUR_KEY'")
+        return None
+    
     url = AIRNOW_BASE_URL
     params = {
         'format': 'text/csv',
         'zipCode': zip_code,
         'date': date,
         'distance': distance,
-        'API_KEY': AIRNOW_API_KEY
+        'API_KEY': api_key
     }
     
     try:
