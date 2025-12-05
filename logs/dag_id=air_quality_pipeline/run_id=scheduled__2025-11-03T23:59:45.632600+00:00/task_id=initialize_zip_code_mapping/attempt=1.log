@@ -1,0 +1,12 @@
+{"timestamp":"2025-11-03T23:59:58.853821Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-11-03T23:59:58.859489Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/air_quality_pipeline.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-03T23:59:58.955314Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/air_quality_pipeline.py","lineno":13,"logger":"py.warnings"}
+{"timestamp":"2025-11-03T23:59:59.031031Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2025-11-03T23:59:59.031433Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2025-11-03T23:59:59.032389Z","level":"info","event":"Current task name:initialize_zip_code_mapping","logger":"task.stdout"}
+{"timestamp":"2025-11-03T23:59:59.034722Z","level":"info","event":"Dag name:air_quality_pipeline","logger":"task.stdout"}
+{"timestamp":"2025-11-03T23:59:59.307813Z","level":"info","event":"Initialized 210 zip codes in mapping table","logger":"root","filename":"air_quality_pipeline.py","lineno":393}
+{"timestamp":"2025-11-03T23:59:59.313043Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":218}
+{"timestamp":"2025-11-03T23:59:59.372225Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2025-11-03T23:59:59.372613Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2025-11-03T23:59:59.372839Z","level":"info","event":"Task operator:<Task(PythonOperator): initialize_zip_code_mapping>","logger":"task.stdout"}

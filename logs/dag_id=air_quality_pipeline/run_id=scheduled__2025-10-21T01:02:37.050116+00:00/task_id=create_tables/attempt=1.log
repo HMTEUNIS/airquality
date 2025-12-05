@@ -1,0 +1,12 @@
+{"timestamp":"2025-10-21T01:02:44.679881Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-10-21T01:02:44.688179Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/air_quality_pipeline.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-10-21T01:02:44.964410Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/air_quality_pipeline.py","lineno":13,"logger":"py.warnings"}
+{"timestamp":"2025-10-21T01:02:45.330279Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2025-10-21T01:02:45.330758Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2025-10-21T01:02:45.331044Z","level":"info","event":"Current task name:create_tables","logger":"task.stdout"}
+{"timestamp":"2025-10-21T01:02:45.334495Z","level":"info","event":"Dag name:air_quality_pipeline","logger":"task.stdout"}
+{"timestamp":"2025-10-21T01:02:45.605257Z","level":"info","event":"Successfully created/verified all tables and migrated column names","logger":"root","filename":"air_quality_pipeline.py","lineno":361}
+{"timestamp":"2025-10-21T01:02:45.608616Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":218}
+{"timestamp":"2025-10-21T01:02:45.733683Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2025-10-21T01:02:45.734233Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2025-10-21T01:02:45.735185Z","level":"info","event":"Task operator:<Task(PythonOperator): create_tables>","logger":"task.stdout"}

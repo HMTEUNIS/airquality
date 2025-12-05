@@ -1,0 +1,911 @@
+{"timestamp":"2025-10-14T05:13:13.847977Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-10-14T05:13:13.848640Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/air_quality_pipeline.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-10-14T05:13:13.879059Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/air_quality_pipeline.py","lineno":14,"logger":"py.warnings"}
+{"timestamp":"2025-10-14T05:13:13.894032Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2025-10-14T05:13:13.894221Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2025-10-14T05:13:13.894325Z","level":"info","event":"Current task name:fetch_and_store_air_quality","logger":"task.stdout"}
+{"timestamp":"2025-10-14T05:13:13.894376Z","level":"info","event":"Dag name:air_quality_pipeline","logger":"task.stdout"}
+{"timestamp":"2025-10-14T05:13:13.896559Z","level":"info","event":"No logical_date found, using current date: 2025-10-14 05:13:13.896399","logger":"root","filename":"air_quality_pipeline.py","lineno":264}
+{"timestamp":"2025-10-14T05:13:14.963376Z","level":"info","event":"Connected to Supabase using Airflow connection 'supabase_db'","logger":"root","filename":"air_quality_pipeline.py","lineno":531}
+{"timestamp":"2025-10-14T05:13:15.146602Z","level":"info","event":"Found 70 unique zip codes in properties table","logger":"root","filename":"air_quality_pipeline.py","lineno":280}
+{"timestamp":"2025-10-14T05:13:15.146778Z","level":"info","event":"Processing date: 2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":296}
+{"timestamp":"2025-10-14T05:13:15.682098Z","level":"info","event":"Fetched 5 records for zip_code=90048, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:15.683270Z","level":"error","event":"Error processing 90048 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:16.193051Z","level":"info","event":"Fetched 5 records for zip_code=90027, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:16.193903Z","level":"error","event":"Error processing 90027 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:16.651927Z","level":"info","event":"Fetched 5 records for zip_code=90037, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:16.654207Z","level":"error","event":"Error processing 90037 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:17.118498Z","level":"info","event":"Fetched 5 records for zip_code=90057, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:17.121604Z","level":"error","event":"Error processing 90057 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:17.630146Z","level":"info","event":"Fetched 5 records for zip_code=90011, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:17.631147Z","level":"error","event":"Error processing 90011 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:18.045220Z","level":"info","event":"Fetched 5 records for zip_code=90028, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:18.047162Z","level":"error","event":"Error processing 90028 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:18.547953Z","level":"info","event":"Fetched 5 records for zip_code=90045, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:18.549182Z","level":"error","event":"Error processing 90045 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:18.957118Z","level":"info","event":"Fetched 5 records for zip_code=90021, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:18.958175Z","level":"error","event":"Error processing 90021 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:19.364405Z","level":"info","event":"Fetched 5 records for zip_code=91607, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:19.365429Z","level":"error","event":"Error processing 91607 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:19.879295Z","level":"info","event":"Fetched 5 records for zip_code=91367, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:19.881513Z","level":"error","event":"Error processing 91367 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:20.390421Z","level":"info","event":"Fetched 5 records for zip_code=90063, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:20.391312Z","level":"error","event":"Error processing 90063 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:20.795615Z","level":"info","event":"Fetched 5 records for zip_code=90032, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:20.796845Z","level":"error","event":"Error processing 90032 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:21.208138Z","level":"info","event":"Fetched 5 records for zip_code=90012, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:21.209778Z","level":"error","event":"Error processing 90012 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:21.617671Z","level":"info","event":"Fetched 5 records for zip_code=90059, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:21.618745Z","level":"error","event":"Error processing 90059 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:21.996578Z","level":"info","event":"Fetched 5 records for zip_code=90062, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:21.997563Z","level":"error","event":"Error processing 90062 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:22.542060Z","level":"info","event":"Fetched 5 records for zip_code=90069, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:22.543504Z","level":"error","event":"Error processing 90069 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:23.053221Z","level":"info","event":"Fetched 5 records for zip_code=90016, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:23.054808Z","level":"error","event":"Error processing 90016 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:23.616362Z","level":"info","event":"Fetched 5 records for zip_code=90067, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:23.618004Z","level":"error","event":"Error processing 90067 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:24.080780Z","level":"info","event":"Fetched 5 records for zip_code=90044, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:24.082565Z","level":"error","event":"Error processing 90044 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:24.502353Z","level":"info","event":"Fetched 5 records for zip_code=90068, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:24.503768Z","level":"error","event":"Error processing 90068 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:25.101841Z","level":"info","event":"Fetched 5 records for zip_code=90036, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:25.103821Z","level":"error","event":"Error processing 90036 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:25.576001Z","level":"info","event":"Fetched 5 records for zip_code=90025, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:25.577442Z","level":"error","event":"Error processing 90025 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:26.070939Z","level":"info","event":"Fetched 5 records for zip_code=91364, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:26.073157Z","level":"error","event":"Error processing 91364 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:26.910859Z","level":"info","event":"Fetched 5 records for zip_code=90024, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:26.912296Z","level":"error","event":"Error processing 90024 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:27.352825Z","level":"info","event":"Fetched 5 records for zip_code=91606, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:27.354444Z","level":"error","event":"Error processing 91606 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:27.867220Z","level":"info","event":"Fetched 5 records for zip_code=90035, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:27.869534Z","level":"error","event":"Error processing 90035 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:28.284987Z","level":"info","event":"Fetched 5 records for zip_code=90031, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:28.286599Z","level":"error","event":"Error processing 90031 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:28.788287Z","level":"info","event":"Fetched 5 records for zip_code=90015, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:28.789442Z","level":"error","event":"Error processing 90015 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:29.197411Z","level":"info","event":"Fetched 5 records for zip_code=90047, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:29.198742Z","level":"error","event":"Error processing 90047 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:29.605825Z","level":"info","event":"Fetched 5 records for zip_code=90056, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:29.607428Z","level":"error","event":"Error processing 90056 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:30.016492Z","level":"info","event":"Fetched 5 records for zip_code=90041, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:30.017762Z","level":"error","event":"Error processing 90041 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:30.406209Z","level":"info","event":"Fetched 5 records for zip_code=91042, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:30.407300Z","level":"error","event":"Error processing 91042 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:30.834039Z","level":"info","event":"Fetched 5 records for zip_code=90019, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:30.835038Z","level":"error","event":"Error processing 90019 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:31.244495Z","level":"info","event":"Fetched 5 records for zip_code=90004, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:31.246448Z","level":"error","event":"Error processing 90004 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:31.682364Z","level":"info","event":"Fetched 5 records for zip_code=90232, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:31.683767Z","level":"error","event":"Error processing 90232 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:32.167121Z","level":"info","event":"Fetched 5 records for zip_code=90065, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:32.168087Z","level":"error","event":"Error processing 90065 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:32.575049Z","level":"info","event":"Fetched 5 records for zip_code=90026, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:32.576241Z","level":"error","event":"Error processing 90026 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:32.984976Z","level":"info","event":"Fetched 5 records for zip_code=90007, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:32.986248Z","level":"error","event":"Error processing 90007 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:33.395936Z","level":"info","event":"Fetched 5 records for zip_code=90014, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:33.396980Z","level":"error","event":"Error processing 90014 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:33.810443Z","level":"info","event":"Fetched 5 records for zip_code=90034, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:33.811838Z","level":"error","event":"Error processing 90034 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:34.317932Z","level":"info","event":"Fetched 5 records for zip_code=90043, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:34.319538Z","level":"error","event":"Error processing 90043 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:34.829985Z","level":"info","event":"Fetched 5 records for zip_code=90033, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:34.831792Z","level":"error","event":"Error processing 90033 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:35.226848Z","level":"info","event":"Fetched 5 records for zip_code=90003, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:35.227830Z","level":"error","event":"Error processing 90003 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:35.624650Z","level":"info","event":"Fetched 5 records for zip_code=90029, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:35.625695Z","level":"error","event":"Error processing 90029 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:36.051312Z","level":"info","event":"Fetched 5 records for zip_code=91403, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:36.052920Z","level":"error","event":"Error processing 91403 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:36.571071Z","level":"info","event":"Fetched 5 records for zip_code=90046, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:36.572837Z","level":"error","event":"Error processing 90046 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:37.086176Z","level":"info","event":"Fetched 5 records for zip_code=90008, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:37.087187Z","level":"error","event":"Error processing 90008 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:37.689663Z","level":"info","event":"Fetched 5 records for zip_code=90038, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:37.690577Z","level":"error","event":"Error processing 90038 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:38.209575Z","level":"info","event":"Fetched 5 records for zip_code=90061, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:38.210761Z","level":"error","event":"Error processing 90061 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:38.601382Z","level":"info","event":"Fetched 5 records for zip_code=90020, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:38.602499Z","level":"error","event":"Error processing 90020 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:38.999964Z","level":"info","event":"Fetched 5 records for zip_code=91602, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:39.001058Z","level":"error","event":"Error processing 91602 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:39.393715Z","level":"info","event":"Fetched 5 records for zip_code=90001, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:39.394685Z","level":"error","event":"Error processing 90001 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:39.954300Z","level":"info","event":"Fetched 5 records for zip_code=91335, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:39.955298Z","level":"error","event":"Error processing 91335 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:40.360343Z","level":"info","event":"Fetched 5 records for zip_code=90002, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:40.362011Z","level":"error","event":"Error processing 90002 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:40.763625Z","level":"info","event":"Fetched 5 records for zip_code=90066, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:40.764496Z","level":"error","event":"Error processing 90066 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:41.183604Z","level":"info","event":"Fetched 5 records for zip_code=90017, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:41.184677Z","level":"error","event":"Error processing 90017 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:41.650929Z","level":"info","event":"Fetched 5 records for zip_code=90006, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:41.652318Z","level":"error","event":"Error processing 90006 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:42.042355Z","level":"info","event":"Fetched 5 records for zip_code=90023, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:42.043829Z","level":"error","event":"Error processing 90023 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:42.435462Z","level":"info","event":"Fetched 5 records for zip_code=90018, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:42.436489Z","level":"error","event":"Error processing 90018 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:42.920967Z","level":"info","event":"Fetched 5 records for zip_code=90042, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:42.921902Z","level":"error","event":"Error processing 90042 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:43.313509Z","level":"info","event":"Fetched 5 records for zip_code=90064, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:43.314715Z","level":"error","event":"Error processing 90064 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:43.850265Z","level":"info","event":"Fetched 5 records for zip_code=90049, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:43.851504Z","level":"error","event":"Error processing 90049 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:44.227681Z","level":"info","event":"Fetched 5 records for zip_code=90022, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:44.229209Z","level":"error","event":"Error processing 90022 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:44.661062Z","level":"info","event":"Fetched 5 records for zip_code=90058, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:44.663173Z","level":"error","event":"Error processing 90058 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:45.068890Z","level":"info","event":"Fetched 5 records for zip_code=90013, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:45.070430Z","level":"error","event":"Error processing 90013 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:45.582620Z","level":"info","event":"Fetched 5 records for zip_code=90005, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:45.583755Z","level":"error","event":"Error processing 90005 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:45.986462Z","level":"info","event":"Fetched 5 records for zip_code=91356, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:45.987602Z","level":"error","event":"Error processing 91356 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:46.505352Z","level":"info","event":"Fetched 5 records for zip_code=90039, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:46.506738Z","level":"error","event":"Error processing 90039 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:46.919785Z","level":"info","event":"Fetched 5 records for zip_code=91605, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:46.921217Z","level":"error","event":"Error processing 91605 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:47.436842Z","level":"info","event":"Fetched 5 records for zip_code=90010, date=2025-10-14","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:47.437884Z","level":"error","event":"Error processing 90010 for 2025-10-14: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:47.438326Z","level":"info","event":"Processing date: 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":296}
+{"timestamp":"2025-10-14T05:13:47.945453Z","level":"info","event":"Fetched 10 records for zip_code=90048, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:47.947025Z","level":"error","event":"Error processing 90048 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:48.451446Z","level":"info","event":"Fetched 10 records for zip_code=90027, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:48.452730Z","level":"error","event":"Error processing 90027 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:48.857790Z","level":"info","event":"Fetched 10 records for zip_code=90037, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:48.859400Z","level":"error","event":"Error processing 90037 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:49.247411Z","level":"info","event":"Fetched 10 records for zip_code=90057, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:49.248679Z","level":"error","event":"Error processing 90057 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:49.677233Z","level":"info","event":"Fetched 10 records for zip_code=90011, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:49.678898Z","level":"error","event":"Error processing 90011 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:50.135314Z","level":"info","event":"Fetched 10 records for zip_code=90028, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:50.136455Z","level":"error","event":"Error processing 90028 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:50.598742Z","level":"info","event":"Fetched 10 records for zip_code=90045, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:50.599754Z","level":"error","event":"Error processing 90045 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:51.114033Z","level":"info","event":"Fetched 10 records for zip_code=90021, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:51.117067Z","level":"error","event":"Error processing 90021 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:51.626175Z","level":"info","event":"Fetched 10 records for zip_code=91607, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:51.628283Z","level":"error","event":"Error processing 91607 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:52.136541Z","level":"info","event":"Fetched 10 records for zip_code=91367, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:52.137588Z","level":"error","event":"Error processing 91367 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:52.545260Z","level":"info","event":"Fetched 10 records for zip_code=90063, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:52.546757Z","level":"error","event":"Error processing 90063 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:52.936348Z","level":"info","event":"Fetched 10 records for zip_code=90032, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:52.937398Z","level":"error","event":"Error processing 90032 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:53.365544Z","level":"info","event":"Fetched 10 records for zip_code=90012, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:53.366461Z","level":"error","event":"Error processing 90012 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:53.780232Z","level":"info","event":"Fetched 10 records for zip_code=90059, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:53.781237Z","level":"error","event":"Error processing 90059 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:54.172857Z","level":"info","event":"Fetched 10 records for zip_code=90062, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:54.174989Z","level":"error","event":"Error processing 90062 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:54.697248Z","level":"info","event":"Fetched 10 records for zip_code=90069, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:54.698227Z","level":"error","event":"Error processing 90069 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:55.183662Z","level":"info","event":"Fetched 10 records for zip_code=90016, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:55.184612Z","level":"error","event":"Error processing 90016 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:55.618898Z","level":"info","event":"Fetched 10 records for zip_code=90067, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:55.620364Z","level":"error","event":"Error processing 90067 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:56.028155Z","level":"info","event":"Fetched 10 records for zip_code=90044, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:56.029139Z","level":"error","event":"Error processing 90044 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:56.480677Z","level":"info","event":"Fetched 10 records for zip_code=90068, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:56.482343Z","level":"error","event":"Error processing 90068 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:56.899949Z","level":"info","event":"Fetched 10 records for zip_code=90036, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:56.901772Z","level":"error","event":"Error processing 90036 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:57.321486Z","level":"info","event":"Fetched 10 records for zip_code=90025, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:57.322918Z","level":"error","event":"Error processing 90025 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:57.739563Z","level":"info","event":"Fetched 10 records for zip_code=91364, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:57.743736Z","level":"error","event":"Error processing 91364 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:58.279887Z","level":"info","event":"Fetched 10 records for zip_code=90024, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:58.282732Z","level":"error","event":"Error processing 90024 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:58.793329Z","level":"info","event":"Fetched 10 records for zip_code=91606, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:58.796150Z","level":"error","event":"Error processing 91606 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:59.298194Z","level":"info","event":"Fetched 10 records for zip_code=90035, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:59.300335Z","level":"error","event":"Error processing 90035 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:13:59.818626Z","level":"info","event":"Fetched 10 records for zip_code=90031, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:13:59.821185Z","level":"error","event":"Error processing 90031 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:00.310832Z","level":"info","event":"Fetched 10 records for zip_code=90015, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:00.313264Z","level":"error","event":"Error processing 90015 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:00.759636Z","level":"info","event":"Fetched 10 records for zip_code=90047, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:00.761602Z","level":"error","event":"Error processing 90047 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:01.356938Z","level":"info","event":"Fetched 10 records for zip_code=90056, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:01.360428Z","level":"error","event":"Error processing 90056 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:01.801325Z","level":"info","event":"Fetched 10 records for zip_code=90041, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:01.803511Z","level":"error","event":"Error processing 90041 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:02.273938Z","level":"info","event":"Fetched 10 records for zip_code=91042, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:02.276108Z","level":"error","event":"Error processing 91042 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:02.693574Z","level":"info","event":"Fetched 10 records for zip_code=90019, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:02.694990Z","level":"error","event":"Error processing 90019 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:03.401717Z","level":"info","event":"Fetched 10 records for zip_code=90004, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:03.402845Z","level":"error","event":"Error processing 90004 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:03.820587Z","level":"info","event":"Fetched 10 records for zip_code=90232, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:03.822512Z","level":"error","event":"Error processing 90232 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:04.324470Z","level":"info","event":"Fetched 10 records for zip_code=90065, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:04.326779Z","level":"error","event":"Error processing 90065 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:04.757169Z","level":"info","event":"Fetched 10 records for zip_code=90026, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:04.758835Z","level":"error","event":"Error processing 90026 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:05.156501Z","level":"info","event":"Fetched 10 records for zip_code=90007, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:05.157684Z","level":"error","event":"Error processing 90007 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:05.655269Z","level":"info","event":"Fetched 10 records for zip_code=90014, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:05.657238Z","level":"error","event":"Error processing 90014 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:06.166307Z","level":"info","event":"Fetched 10 records for zip_code=90034, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:06.167496Z","level":"error","event":"Error processing 90034 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:06.673164Z","level":"info","event":"Fetched 10 records for zip_code=90043, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:06.674079Z","level":"error","event":"Error processing 90043 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:07.194598Z","level":"info","event":"Fetched 10 records for zip_code=90033, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:07.196102Z","level":"error","event":"Error processing 90033 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:07.703495Z","level":"info","event":"Fetched 10 records for zip_code=90003, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:07.704600Z","level":"error","event":"Error processing 90003 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:08.218045Z","level":"info","event":"Fetched 10 records for zip_code=90029, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:08.219838Z","level":"error","event":"Error processing 90029 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:08.727378Z","level":"info","event":"Fetched 10 records for zip_code=91403, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:08.728635Z","level":"error","event":"Error processing 91403 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:09.239353Z","level":"info","event":"Fetched 10 records for zip_code=90046, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:09.240355Z","level":"error","event":"Error processing 90046 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:09.750871Z","level":"info","event":"Fetched 10 records for zip_code=90008, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:09.752220Z","level":"error","event":"Error processing 90008 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:10.168739Z","level":"info","event":"Fetched 10 records for zip_code=90038, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:10.170120Z","level":"error","event":"Error processing 90038 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:10.700110Z","level":"info","event":"Fetched 10 records for zip_code=90061, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:10.701497Z","level":"error","event":"Error processing 90061 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:11.119839Z","level":"info","event":"Fetched 10 records for zip_code=90020, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:11.121013Z","level":"error","event":"Error processing 90020 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:11.730465Z","level":"info","event":"Fetched 10 records for zip_code=91602, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:11.731566Z","level":"error","event":"Error processing 91602 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:12.180093Z","level":"info","event":"Fetched 10 records for zip_code=90001, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:12.181027Z","level":"error","event":"Error processing 90001 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:12.623380Z","level":"info","event":"Fetched 10 records for zip_code=91335, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:12.624395Z","level":"error","event":"Error processing 91335 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:13.135753Z","level":"info","event":"Fetched 10 records for zip_code=90002, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:13.137204Z","level":"error","event":"Error processing 90002 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:13.546688Z","level":"info","event":"Fetched 10 records for zip_code=90066, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:13.548642Z","level":"error","event":"Error processing 90066 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:13.974137Z","level":"info","event":"Fetched 10 records for zip_code=90017, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:13.975027Z","level":"error","event":"Error processing 90017 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:14.376354Z","level":"info","event":"Fetched 10 records for zip_code=90006, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:14.378693Z","level":"error","event":"Error processing 90006 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:14.806745Z","level":"info","event":"Fetched 10 records for zip_code=90023, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:14.810119Z","level":"error","event":"Error processing 90023 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:15.235923Z","level":"info","event":"Fetched 10 records for zip_code=90018, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:15.237967Z","level":"error","event":"Error processing 90018 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:15.778917Z","level":"info","event":"Fetched 10 records for zip_code=90042, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:15.781855Z","level":"error","event":"Error processing 90042 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:16.287746Z","level":"info","event":"Fetched 10 records for zip_code=90064, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:16.289693Z","level":"error","event":"Error processing 90064 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:16.757148Z","level":"info","event":"Fetched 10 records for zip_code=90049, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:16.758663Z","level":"error","event":"Error processing 90049 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:17.219319Z","level":"info","event":"Fetched 10 records for zip_code=90022, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:17.221031Z","level":"error","event":"Error processing 90022 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:17.604821Z","level":"info","event":"Fetched 10 records for zip_code=90058, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:17.605972Z","level":"error","event":"Error processing 90058 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:18.112086Z","level":"info","event":"Fetched 10 records for zip_code=90013, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:18.113839Z","level":"error","event":"Error processing 90013 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:18.660723Z","level":"info","event":"Fetched 10 records for zip_code=90005, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:18.662723Z","level":"error","event":"Error processing 90005 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:19.070805Z","level":"info","event":"Fetched 10 records for zip_code=91356, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:19.072389Z","level":"error","event":"Error processing 91356 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:19.479785Z","level":"info","event":"Fetched 10 records for zip_code=90039, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:19.482023Z","level":"error","event":"Error processing 90039 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:19.887061Z","level":"info","event":"Fetched 10 records for zip_code=91605, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:19.888186Z","level":"error","event":"Error processing 91605 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:20.307422Z","level":"info","event":"Fetched 10 records for zip_code=90010, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:20.309320Z","level":"error","event":"Error processing 90010 for 2025-10-13: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:20.310272Z","level":"info","event":"Processing date: 2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":296}
+{"timestamp":"2025-10-14T05:14:20.810390Z","level":"info","event":"Fetched 10 records for zip_code=90048, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:20.811695Z","level":"error","event":"Error processing 90048 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:21.323272Z","level":"info","event":"Fetched 10 records for zip_code=90027, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:21.324933Z","level":"error","event":"Error processing 90027 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:21.740565Z","level":"info","event":"Fetched 10 records for zip_code=90037, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:21.741969Z","level":"error","event":"Error processing 90037 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:22.140127Z","level":"info","event":"Fetched 10 records for zip_code=90057, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:22.141201Z","level":"error","event":"Error processing 90057 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:22.549550Z","level":"info","event":"Fetched 10 records for zip_code=90011, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:22.550772Z","level":"error","event":"Error processing 90011 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:22.941292Z","level":"info","event":"Fetched 10 records for zip_code=90028, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:22.942393Z","level":"error","event":"Error processing 90028 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:23.493218Z","level":"info","event":"Fetched 10 records for zip_code=90045, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:23.494742Z","level":"error","event":"Error processing 90045 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:23.983381Z","level":"info","event":"Fetched 10 records for zip_code=90021, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:23.984755Z","level":"error","event":"Error processing 90021 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:24.371791Z","level":"info","event":"Fetched 10 records for zip_code=91607, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:24.372870Z","level":"error","event":"Error processing 91607 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:24.744465Z","level":"info","event":"Fetched 10 records for zip_code=91367, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:24.746311Z","level":"error","event":"Error processing 91367 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:25.155777Z","level":"info","event":"Fetched 10 records for zip_code=90063, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:25.156808Z","level":"error","event":"Error processing 90063 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:25.583820Z","level":"info","event":"Fetched 10 records for zip_code=90032, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:25.585467Z","level":"error","event":"Error processing 90032 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:26.005691Z","level":"info","event":"Fetched 10 records for zip_code=90012, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:26.008337Z","level":"error","event":"Error processing 90012 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:26.419752Z","level":"info","event":"Fetched 10 records for zip_code=90059, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:26.421003Z","level":"error","event":"Error processing 90059 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:26.856782Z","level":"info","event":"Fetched 10 records for zip_code=90062, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:26.858700Z","level":"error","event":"Error processing 90062 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:27.276134Z","level":"info","event":"Fetched 10 records for zip_code=90069, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:27.277635Z","level":"error","event":"Error processing 90069 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:27.675103Z","level":"info","event":"Fetched 10 records for zip_code=90016, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:27.676222Z","level":"error","event":"Error processing 90016 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:28.184685Z","level":"info","event":"Fetched 10 records for zip_code=90067, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:28.186585Z","level":"error","event":"Error processing 90067 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:28.571153Z","level":"info","event":"Fetched 10 records for zip_code=90044, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:28.572202Z","level":"error","event":"Error processing 90044 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:29.002005Z","level":"info","event":"Fetched 10 records for zip_code=90068, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:29.002963Z","level":"error","event":"Error processing 90068 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:29.413010Z","level":"info","event":"Fetched 10 records for zip_code=90036, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:29.414301Z","level":"error","event":"Error processing 90036 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:29.820706Z","level":"info","event":"Fetched 10 records for zip_code=90025, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:29.822301Z","level":"error","event":"Error processing 90025 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:30.230530Z","level":"info","event":"Fetched 10 records for zip_code=91364, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:30.232068Z","level":"error","event":"Error processing 91364 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:30.645083Z","level":"info","event":"Fetched 10 records for zip_code=90024, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:30.646659Z","level":"error","event":"Error processing 90024 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:31.054711Z","level":"info","event":"Fetched 10 records for zip_code=91606, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:31.056252Z","level":"error","event":"Error processing 91606 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:31.466116Z","level":"info","event":"Fetched 10 records for zip_code=90035, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:31.467863Z","level":"error","event":"Error processing 90035 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:31.868828Z","level":"info","event":"Fetched 10 records for zip_code=90031, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:31.870350Z","level":"error","event":"Error processing 90031 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:32.248541Z","level":"info","event":"Fetched 10 records for zip_code=90015, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:32.266175Z","level":"error","event":"Error processing 90015 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:32.670437Z","level":"info","event":"Fetched 10 records for zip_code=90047, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:32.672302Z","level":"error","event":"Error processing 90047 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:33.071666Z","level":"info","event":"Fetched 10 records for zip_code=90056, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:33.072802Z","level":"error","event":"Error processing 90056 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:33.507581Z","level":"info","event":"Fetched 10 records for zip_code=90041, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:33.508669Z","level":"error","event":"Error processing 90041 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:33.921194Z","level":"info","event":"Fetched 10 records for zip_code=91042, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:33.922091Z","level":"error","event":"Error processing 91042 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:34.326351Z","level":"info","event":"Fetched 10 records for zip_code=90019, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:34.327792Z","level":"error","event":"Error processing 90019 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:34.840672Z","level":"info","event":"Fetched 10 records for zip_code=90004, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:34.842638Z","level":"error","event":"Error processing 90004 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:35.266921Z","level":"info","event":"Fetched 10 records for zip_code=90232, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:35.268198Z","level":"error","event":"Error processing 90232 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:35.762036Z","level":"info","event":"Fetched 10 records for zip_code=90065, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:35.764183Z","level":"error","event":"Error processing 90065 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:36.180970Z","level":"info","event":"Fetched 10 records for zip_code=90026, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:36.184131Z","level":"error","event":"Error processing 90026 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:36.888721Z","level":"info","event":"Fetched 10 records for zip_code=90007, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:36.894196Z","level":"error","event":"Error processing 90007 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:37.465413Z","level":"info","event":"Fetched 10 records for zip_code=90014, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:37.469890Z","level":"error","event":"Error processing 90014 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:38.049930Z","level":"info","event":"Fetched 10 records for zip_code=90034, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:38.054413Z","level":"error","event":"Error processing 90034 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:38.633194Z","level":"info","event":"Fetched 10 records for zip_code=90043, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:38.643302Z","level":"error","event":"Error processing 90043 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:39.105700Z","level":"info","event":"Fetched 10 records for zip_code=90033, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:39.112915Z","level":"error","event":"Error processing 90033 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:39.720208Z","level":"info","event":"Fetched 10 records for zip_code=90003, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:39.723294Z","level":"error","event":"Error processing 90003 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:40.185263Z","level":"info","event":"Fetched 10 records for zip_code=90029, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:40.187778Z","level":"error","event":"Error processing 90029 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:40.710646Z","level":"info","event":"Fetched 10 records for zip_code=91403, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:40.712458Z","level":"error","event":"Error processing 91403 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:41.205778Z","level":"info","event":"Fetched 10 records for zip_code=90046, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:41.210499Z","level":"error","event":"Error processing 90046 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:49.898782Z","level":"info","event":"Fetched 10 records for zip_code=90008, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:49.902805Z","level":"error","event":"Error processing 90008 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:50.364552Z","level":"info","event":"Fetched 10 records for zip_code=90038, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:50.366478Z","level":"error","event":"Error processing 90038 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:50.814478Z","level":"info","event":"Fetched 10 records for zip_code=90061, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:50.817597Z","level":"error","event":"Error processing 90061 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:51.239399Z","level":"info","event":"Fetched 10 records for zip_code=90020, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:51.247816Z","level":"error","event":"Error processing 90020 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:51.677287Z","level":"info","event":"Fetched 10 records for zip_code=91602, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:51.680331Z","level":"error","event":"Error processing 91602 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:52.252211Z","level":"info","event":"Fetched 10 records for zip_code=90001, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:52.254105Z","level":"error","event":"Error processing 90001 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:52.761308Z","level":"info","event":"Fetched 10 records for zip_code=91335, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:52.762733Z","level":"error","event":"Error processing 91335 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:53.170995Z","level":"info","event":"Fetched 10 records for zip_code=90002, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:53.173101Z","level":"error","event":"Error processing 90002 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:53.558363Z","level":"info","event":"Fetched 10 records for zip_code=90066, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:53.559877Z","level":"error","event":"Error processing 90066 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:53.978693Z","level":"info","event":"Fetched 10 records for zip_code=90017, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:53.979952Z","level":"error","event":"Error processing 90017 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:54.502193Z","level":"info","event":"Fetched 10 records for zip_code=90006, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:54.503701Z","level":"error","event":"Error processing 90006 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:55.016844Z","level":"info","event":"Fetched 10 records for zip_code=90023, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:55.018082Z","level":"error","event":"Error processing 90023 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:55.524684Z","level":"info","event":"Fetched 10 records for zip_code=90018, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:55.526819Z","level":"error","event":"Error processing 90018 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:56.038491Z","level":"info","event":"Fetched 10 records for zip_code=90042, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:56.039869Z","level":"error","event":"Error processing 90042 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:56.551118Z","level":"info","event":"Fetched 10 records for zip_code=90064, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:56.552961Z","level":"error","event":"Error processing 90064 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:57.063049Z","level":"info","event":"Fetched 10 records for zip_code=90049, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:57.064701Z","level":"error","event":"Error processing 90049 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:57.471767Z","level":"info","event":"Fetched 10 records for zip_code=90022, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:57.473158Z","level":"error","event":"Error processing 90022 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:57.879967Z","level":"info","event":"Fetched 10 records for zip_code=90058, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:57.881474Z","level":"error","event":"Error processing 90058 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:58.281085Z","level":"info","event":"Fetched 10 records for zip_code=90013, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:58.281961Z","level":"error","event":"Error processing 90013 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:58.705296Z","level":"info","event":"Fetched 10 records for zip_code=90005, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:58.706214Z","level":"error","event":"Error processing 90005 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:59.091595Z","level":"info","event":"Fetched 10 records for zip_code=91356, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:59.092592Z","level":"error","event":"Error processing 91356 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:14:59.518442Z","level":"info","event":"Fetched 10 records for zip_code=90039, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:14:59.519710Z","level":"error","event":"Error processing 90039 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:00.033330Z","level":"info","event":"Fetched 10 records for zip_code=91605, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:00.034795Z","level":"error","event":"Error processing 91605 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:00.544081Z","level":"info","event":"Fetched 10 records for zip_code=90010, date=2025-10-12","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:00.545014Z","level":"error","event":"Error processing 90010 for 2025-10-12: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:00.545414Z","level":"info","event":"Processing date: 2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":296}
+{"timestamp":"2025-10-14T05:15:01.056545Z","level":"info","event":"Fetched 10 records for zip_code=90048, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:01.057615Z","level":"error","event":"Error processing 90048 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:01.650421Z","level":"info","event":"Fetched 10 records for zip_code=90027, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:01.652031Z","level":"error","event":"Error processing 90027 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:02.054786Z","level":"info","event":"Fetched 10 records for zip_code=90037, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:02.056737Z","level":"error","event":"Error processing 90037 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:02.695415Z","level":"info","event":"Fetched 10 records for zip_code=90057, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:02.696817Z","level":"error","event":"Error processing 90057 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:03.211383Z","level":"info","event":"Fetched 10 records for zip_code=90011, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:03.212597Z","level":"error","event":"Error processing 90011 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:03.821742Z","level":"info","event":"Fetched 10 records for zip_code=90028, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:03.823056Z","level":"error","event":"Error processing 90028 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:04.334343Z","level":"info","event":"Fetched 10 records for zip_code=90045, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:04.336360Z","level":"error","event":"Error processing 90045 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:04.843157Z","level":"info","event":"Fetched 10 records for zip_code=90021, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:04.845011Z","level":"error","event":"Error processing 90021 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:05.357153Z","level":"info","event":"Fetched 10 records for zip_code=91607, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:05.358279Z","level":"error","event":"Error processing 91607 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:05.869365Z","level":"info","event":"Fetched 10 records for zip_code=91367, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:05.870956Z","level":"error","event":"Error processing 91367 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:06.386145Z","level":"info","event":"Fetched 10 records for zip_code=90063, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:06.389229Z","level":"error","event":"Error processing 90063 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:06.999510Z","level":"info","event":"Fetched 10 records for zip_code=90032, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:07.000722Z","level":"error","event":"Error processing 90032 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:07.713140Z","level":"info","event":"Fetched 10 records for zip_code=90012, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:07.714364Z","level":"error","event":"Error processing 90012 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:08.225069Z","level":"info","event":"Fetched 10 records for zip_code=90059, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:08.226232Z","level":"error","event":"Error processing 90059 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:08.843909Z","level":"info","event":"Fetched 10 records for zip_code=90062, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:08.844865Z","level":"error","event":"Error processing 90062 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:09.351552Z","level":"info","event":"Fetched 10 records for zip_code=90069, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:09.353359Z","level":"error","event":"Error processing 90069 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:09.863607Z","level":"info","event":"Fetched 10 records for zip_code=90016, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:09.864998Z","level":"error","event":"Error processing 90016 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:10.375173Z","level":"info","event":"Fetched 10 records for zip_code=90067, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:10.376277Z","level":"error","event":"Error processing 90067 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:10.887159Z","level":"info","event":"Fetched 10 records for zip_code=90044, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:10.888167Z","level":"error","event":"Error processing 90044 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:11.401841Z","level":"info","event":"Fetched 10 records for zip_code=90068, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:11.403595Z","level":"error","event":"Error processing 90068 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:12.014227Z","level":"info","event":"Fetched 10 records for zip_code=90036, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:12.015667Z","level":"error","event":"Error processing 90036 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:12.526238Z","level":"info","event":"Fetched 10 records for zip_code=90025, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:12.528544Z","level":"error","event":"Error processing 90025 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:13.105738Z","level":"info","event":"Fetched 10 records for zip_code=91364, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:13.107664Z","level":"error","event":"Error processing 91364 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:13.749136Z","level":"info","event":"Fetched 10 records for zip_code=90024, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:13.750934Z","level":"error","event":"Error processing 90024 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:14.471972Z","level":"info","event":"Fetched 10 records for zip_code=91606, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:14.474080Z","level":"error","event":"Error processing 91606 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:15.291161Z","level":"info","event":"Fetched 10 records for zip_code=90035, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:15.292906Z","level":"error","event":"Error processing 90035 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:15.802821Z","level":"info","event":"Fetched 10 records for zip_code=90031, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:15.804229Z","level":"error","event":"Error processing 90031 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:16.420194Z","level":"info","event":"Fetched 10 records for zip_code=90015, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:16.421751Z","level":"error","event":"Error processing 90015 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:17.004375Z","level":"info","event":"Fetched 10 records for zip_code=90047, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:17.005933Z","level":"error","event":"Error processing 90047 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:17.544197Z","level":"info","event":"Fetched 10 records for zip_code=90056, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:17.545455Z","level":"error","event":"Error processing 90056 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:18.003385Z","level":"info","event":"Fetched 10 records for zip_code=90041, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:18.004375Z","level":"error","event":"Error processing 90041 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:18.568585Z","level":"info","event":"Fetched 10 records for zip_code=91042, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:18.569812Z","level":"error","event":"Error processing 91042 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:19.079859Z","level":"info","event":"Fetched 10 records for zip_code=90019, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:19.081041Z","level":"error","event":"Error processing 90019 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:19.593069Z","level":"info","event":"Fetched 10 records for zip_code=90004, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:19.595803Z","level":"error","event":"Error processing 90004 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:20.108221Z","level":"info","event":"Fetched 10 records for zip_code=90232, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:20.109532Z","level":"error","event":"Error processing 90232 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:20.616067Z","level":"info","event":"Fetched 10 records for zip_code=90065, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:20.617189Z","level":"error","event":"Error processing 90065 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:21.129481Z","level":"info","event":"Fetched 10 records for zip_code=90026, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:21.131421Z","level":"error","event":"Error processing 90026 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:21.640263Z","level":"info","event":"Fetched 10 records for zip_code=90007, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:21.643244Z","level":"error","event":"Error processing 90007 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:22.150743Z","level":"info","event":"Fetched 10 records for zip_code=90014, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:22.154879Z","level":"error","event":"Error processing 90014 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:22.869692Z","level":"info","event":"Fetched 10 records for zip_code=90034, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:22.873993Z","level":"error","event":"Error processing 90034 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:23.425863Z","level":"info","event":"Fetched 10 records for zip_code=90043, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:23.429441Z","level":"error","event":"Error processing 90043 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:23.995440Z","level":"info","event":"Fetched 10 records for zip_code=90033, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:23.997368Z","level":"error","event":"Error processing 90033 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:24.497819Z","level":"info","event":"Fetched 10 records for zip_code=90003, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:24.499770Z","level":"error","event":"Error processing 90003 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:24.999323Z","level":"info","event":"Fetched 10 records for zip_code=90029, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:25.001259Z","level":"error","event":"Error processing 90029 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:25.531795Z","level":"info","event":"Fetched 10 records for zip_code=91403, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:25.536707Z","level":"error","event":"Error processing 91403 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:26.144707Z","level":"info","event":"Fetched 10 records for zip_code=90046, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:26.147130Z","level":"error","event":"Error processing 90046 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:26.650428Z","level":"info","event":"Fetched 10 records for zip_code=90008, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:26.651951Z","level":"error","event":"Error processing 90008 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:27.171006Z","level":"info","event":"Fetched 10 records for zip_code=90038, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:27.173487Z","level":"error","event":"Error processing 90038 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:27.785541Z","level":"info","event":"Fetched 10 records for zip_code=90061, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:27.788702Z","level":"error","event":"Error processing 90061 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:28.359926Z","level":"info","event":"Fetched 10 records for zip_code=90020, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:28.366664Z","level":"error","event":"Error processing 90020 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:28.910770Z","level":"info","event":"Fetched 10 records for zip_code=91602, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:28.912494Z","level":"error","event":"Error processing 91602 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:29.526080Z","level":"info","event":"Fetched 10 records for zip_code=90001, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:29.528015Z","level":"error","event":"Error processing 90001 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:30.002111Z","level":"info","event":"Fetched 10 records for zip_code=91335, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:30.004290Z","level":"error","event":"Error processing 91335 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:30.444903Z","level":"info","event":"Fetched 10 records for zip_code=90002, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:30.446123Z","level":"error","event":"Error processing 90002 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:30.959405Z","level":"info","event":"Fetched 10 records for zip_code=90066, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:30.961141Z","level":"error","event":"Error processing 90066 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:31.472155Z","level":"info","event":"Fetched 10 records for zip_code=90017, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:31.473756Z","level":"error","event":"Error processing 90017 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:31.983656Z","level":"info","event":"Fetched 10 records for zip_code=90006, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:31.984968Z","level":"error","event":"Error processing 90006 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:32.495193Z","level":"info","event":"Fetched 10 records for zip_code=90023, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:32.496476Z","level":"error","event":"Error processing 90023 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:32.902884Z","level":"info","event":"Fetched 10 records for zip_code=90018, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:32.904686Z","level":"error","event":"Error processing 90018 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:33.415143Z","level":"info","event":"Fetched 10 records for zip_code=90042, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:33.417239Z","level":"error","event":"Error processing 90042 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:34.013488Z","level":"info","event":"Fetched 10 records for zip_code=90064, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:34.014728Z","level":"error","event":"Error processing 90064 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:34.543070Z","level":"info","event":"Fetched 10 records for zip_code=90049, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:34.544244Z","level":"error","event":"Error processing 90049 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:35.055971Z","level":"info","event":"Fetched 10 records for zip_code=90022, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:35.057888Z","level":"error","event":"Error processing 90022 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:35.473437Z","level":"info","event":"Fetched 10 records for zip_code=90058, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:35.474692Z","level":"error","event":"Error processing 90058 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:35.977298Z","level":"info","event":"Fetched 10 records for zip_code=90013, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:35.978492Z","level":"error","event":"Error processing 90013 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:36.375417Z","level":"info","event":"Fetched 10 records for zip_code=90005, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:36.376592Z","level":"error","event":"Error processing 90005 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:36.761634Z","level":"info","event":"Fetched 10 records for zip_code=91356, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:36.763921Z","level":"error","event":"Error processing 91356 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:37.211181Z","level":"info","event":"Fetched 10 records for zip_code=90039, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:37.213450Z","level":"error","event":"Error processing 90039 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:37.644955Z","level":"info","event":"Fetched 10 records for zip_code=91605, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:37.646585Z","level":"error","event":"Error processing 91605 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:38.078359Z","level":"info","event":"Fetched 10 records for zip_code=90010, date=2025-10-11","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:38.079611Z","level":"error","event":"Error processing 90010 for 2025-10-11: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:38.080212Z","level":"info","event":"Processing date: 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":296}
+{"timestamp":"2025-10-14T05:15:38.477406Z","level":"info","event":"Fetched 10 records for zip_code=90048, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:38.478912Z","level":"error","event":"Error processing 90048 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:38.891795Z","level":"info","event":"Fetched 10 records for zip_code=90027, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:38.893905Z","level":"error","event":"Error processing 90027 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:39.428584Z","level":"info","event":"Fetched 10 records for zip_code=90037, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:39.430174Z","level":"error","event":"Error processing 90037 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:39.842346Z","level":"info","event":"Fetched 10 records for zip_code=90057, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:39.843801Z","level":"error","event":"Error processing 90057 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:40.278279Z","level":"info","event":"Fetched 10 records for zip_code=90011, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:40.280688Z","level":"error","event":"Error processing 90011 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:40.685613Z","level":"info","event":"Fetched 10 records for zip_code=90028, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:40.687322Z","level":"error","event":"Error processing 90028 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:41.096861Z","level":"info","event":"Fetched 10 records for zip_code=90045, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:41.098709Z","level":"error","event":"Error processing 90045 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:41.498514Z","level":"info","event":"Fetched 10 records for zip_code=90021, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:41.499857Z","level":"error","event":"Error processing 90021 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:41.969722Z","level":"info","event":"Fetched 10 records for zip_code=91607, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:41.971573Z","level":"error","event":"Error processing 91607 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:42.428340Z","level":"info","event":"Fetched 10 records for zip_code=91367, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:42.430445Z","level":"error","event":"Error processing 91367 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:42.872027Z","level":"info","event":"Fetched 10 records for zip_code=90063, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:42.873831Z","level":"error","event":"Error processing 90063 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:43.603907Z","level":"info","event":"Fetched 10 records for zip_code=90032, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:43.605776Z","level":"error","event":"Error processing 90032 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:43.997749Z","level":"info","event":"Fetched 10 records for zip_code=90012, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:43.998768Z","level":"error","event":"Error processing 90012 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:44.476439Z","level":"info","event":"Fetched 10 records for zip_code=90059, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:44.477963Z","level":"error","event":"Error processing 90059 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:44.875053Z","level":"info","event":"Fetched 10 records for zip_code=90062, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:44.877414Z","level":"error","event":"Error processing 90062 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:45.272276Z","level":"info","event":"Fetched 10 records for zip_code=90069, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:45.273407Z","level":"error","event":"Error processing 90069 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:45.704098Z","level":"info","event":"Fetched 10 records for zip_code=90016, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:45.705568Z","level":"error","event":"Error processing 90016 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:46.106083Z","level":"info","event":"Fetched 10 records for zip_code=90067, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:46.107134Z","level":"error","event":"Error processing 90067 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:46.524819Z","level":"info","event":"Fetched 10 records for zip_code=90044, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:46.526478Z","level":"error","event":"Error processing 90044 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:46.928026Z","level":"info","event":"Fetched 10 records for zip_code=90068, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:46.929407Z","level":"error","event":"Error processing 90068 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:47.338543Z","level":"info","event":"Fetched 10 records for zip_code=90036, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:47.340447Z","level":"error","event":"Error processing 90036 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:47.749879Z","level":"info","event":"Fetched 10 records for zip_code=90025, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:47.751265Z","level":"error","event":"Error processing 90025 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:48.161094Z","level":"info","event":"Fetched 10 records for zip_code=91364, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:48.162069Z","level":"error","event":"Error processing 91364 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:48.548742Z","level":"info","event":"Fetched 10 records for zip_code=90024, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:48.549784Z","level":"error","event":"Error processing 90024 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:48.962367Z","level":"info","event":"Fetched 10 records for zip_code=91606, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:48.963403Z","level":"error","event":"Error processing 91606 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:49.360737Z","level":"info","event":"Fetched 10 records for zip_code=90035, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:49.362613Z","level":"error","event":"Error processing 90035 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:49.799892Z","level":"info","event":"Fetched 10 records for zip_code=90031, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:49.801157Z","level":"error","event":"Error processing 90031 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:50.196337Z","level":"info","event":"Fetched 10 records for zip_code=90015, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:50.197227Z","level":"error","event":"Error processing 90015 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:50.618971Z","level":"info","event":"Fetched 10 records for zip_code=90047, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:50.620061Z","level":"error","event":"Error processing 90047 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:51.138987Z","level":"info","event":"Fetched 10 records for zip_code=90056, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:51.140223Z","level":"error","event":"Error processing 90056 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:51.548043Z","level":"info","event":"Fetched 10 records for zip_code=90041, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:51.549237Z","level":"error","event":"Error processing 90041 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:51.947611Z","level":"info","event":"Fetched 10 records for zip_code=91042, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:51.948692Z","level":"error","event":"Error processing 91042 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:52.339531Z","level":"info","event":"Fetched 10 records for zip_code=90019, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:52.340679Z","level":"error","event":"Error processing 90019 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:52.749199Z","level":"info","event":"Fetched 10 records for zip_code=90004, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:52.751142Z","level":"error","event":"Error processing 90004 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:53.162994Z","level":"info","event":"Fetched 10 records for zip_code=90232, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:53.164624Z","level":"error","event":"Error processing 90232 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:53.593932Z","level":"info","event":"Fetched 10 records for zip_code=90065, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:53.595744Z","level":"error","event":"Error processing 90065 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:54.009110Z","level":"info","event":"Fetched 10 records for zip_code=90026, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:54.011780Z","level":"error","event":"Error processing 90026 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:54.512776Z","level":"info","event":"Fetched 10 records for zip_code=90007, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:54.514624Z","level":"error","event":"Error processing 90007 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:54.920743Z","level":"info","event":"Fetched 10 records for zip_code=90014, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:54.922358Z","level":"error","event":"Error processing 90014 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:55.331930Z","level":"info","event":"Fetched 10 records for zip_code=90034, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:55.333353Z","level":"error","event":"Error processing 90034 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:55.843513Z","level":"info","event":"Fetched 10 records for zip_code=90043, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:55.844423Z","level":"error","event":"Error processing 90043 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:56.248125Z","level":"info","event":"Fetched 10 records for zip_code=90033, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:56.249420Z","level":"error","event":"Error processing 90033 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:56.649356Z","level":"info","event":"Fetched 10 records for zip_code=90003, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:56.650599Z","level":"error","event":"Error processing 90003 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:57.074913Z","level":"info","event":"Fetched 10 records for zip_code=90029, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:57.075967Z","level":"error","event":"Error processing 90029 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:57.586748Z","level":"info","event":"Fetched 10 records for zip_code=91403, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:57.588435Z","level":"error","event":"Error processing 91403 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:57.998388Z","level":"info","event":"Fetched 10 records for zip_code=90046, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:57.999960Z","level":"error","event":"Error processing 90046 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:58.506883Z","level":"info","event":"Fetched 10 records for zip_code=90008, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:58.507870Z","level":"error","event":"Error processing 90008 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:58.913945Z","level":"info","event":"Fetched 10 records for zip_code=90038, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:58.915700Z","level":"error","event":"Error processing 90038 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:59.428300Z","level":"info","event":"Fetched 10 records for zip_code=90061, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:59.430752Z","level":"error","event":"Error processing 90061 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:15:59.876663Z","level":"info","event":"Fetched 10 records for zip_code=90020, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:15:59.881538Z","level":"error","event":"Error processing 90020 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:00.347559Z","level":"info","event":"Fetched 10 records for zip_code=91602, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:00.348984Z","level":"error","event":"Error processing 91602 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:01.077382Z","level":"info","event":"Fetched 10 records for zip_code=90001, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:01.092928Z","level":"error","event":"Error processing 90001 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:01.652508Z","level":"info","event":"Fetched 10 records for zip_code=91335, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:01.654628Z","level":"error","event":"Error processing 91335 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:02.192902Z","level":"info","event":"Fetched 10 records for zip_code=90002, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:02.194136Z","level":"error","event":"Error processing 90002 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:02.705400Z","level":"info","event":"Fetched 10 records for zip_code=90066, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:02.708368Z","level":"error","event":"Error processing 90066 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:03.219186Z","level":"info","event":"Fetched 10 records for zip_code=90017, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:03.222120Z","level":"error","event":"Error processing 90017 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:03.832825Z","level":"info","event":"Fetched 10 records for zip_code=90006, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:03.835088Z","level":"error","event":"Error processing 90006 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:04.344003Z","level":"info","event":"Fetched 10 records for zip_code=90023, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:04.346130Z","level":"error","event":"Error processing 90023 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:04.855786Z","level":"info","event":"Fetched 10 records for zip_code=90018, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:04.859608Z","level":"error","event":"Error processing 90018 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:05.469082Z","level":"info","event":"Fetched 10 records for zip_code=90042, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:05.472510Z","level":"error","event":"Error processing 90042 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:05.976782Z","level":"info","event":"Fetched 10 records for zip_code=90064, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:05.981435Z","level":"error","event":"Error processing 90064 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:06.492509Z","level":"info","event":"Fetched 10 records for zip_code=90049, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:06.494256Z","level":"error","event":"Error processing 90049 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:07.006555Z","level":"info","event":"Fetched 10 records for zip_code=90022, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:07.011370Z","level":"error","event":"Error processing 90022 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:07.521147Z","level":"info","event":"Fetched 10 records for zip_code=90058, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:07.523823Z","level":"error","event":"Error processing 90058 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:08.132704Z","level":"info","event":"Fetched 10 records for zip_code=90013, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:08.134639Z","level":"error","event":"Error processing 90013 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:08.644857Z","level":"info","event":"Fetched 10 records for zip_code=90005, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:08.646184Z","level":"error","event":"Error processing 90005 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:09.156530Z","level":"info","event":"Fetched 10 records for zip_code=91356, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:09.157572Z","level":"error","event":"Error processing 91356 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:09.666656Z","level":"info","event":"Fetched 10 records for zip_code=90039, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:09.667854Z","level":"error","event":"Error processing 90039 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:10.181322Z","level":"info","event":"Fetched 10 records for zip_code=91605, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:10.182442Z","level":"error","event":"Error processing 91605 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:10.693061Z","level":"info","event":"Fetched 10 records for zip_code=90010, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:10.694729Z","level":"error","event":"Error processing 90010 for 2025-10-10: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:10.695428Z","level":"info","event":"Processing date: 2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":296}
+{"timestamp":"2025-10-14T05:16:11.204596Z","level":"info","event":"Fetched 10 records for zip_code=90048, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:11.205590Z","level":"error","event":"Error processing 90048 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:11.614883Z","level":"info","event":"Fetched 10 records for zip_code=90027, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:11.616773Z","level":"error","event":"Error processing 90027 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:11.998836Z","level":"info","event":"Fetched 10 records for zip_code=90037, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:11.999871Z","level":"error","event":"Error processing 90037 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:12.434051Z","level":"info","event":"Fetched 10 records for zip_code=90057, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:12.435895Z","level":"error","event":"Error processing 90057 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:12.948602Z","level":"info","event":"Fetched 10 records for zip_code=90011, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:12.950004Z","level":"error","event":"Error processing 90011 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:13.347661Z","level":"info","event":"Fetched 10 records for zip_code=90028, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:13.349686Z","level":"error","event":"Error processing 90028 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:13.763010Z","level":"info","event":"Fetched 10 records for zip_code=90045, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:13.764215Z","level":"error","event":"Error processing 90045 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:14.172143Z","level":"info","event":"Fetched 10 records for zip_code=90021, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:14.173176Z","level":"error","event":"Error processing 90021 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:14.689109Z","level":"info","event":"Fetched 10 records for zip_code=91607, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:14.690084Z","level":"error","event":"Error processing 91607 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:15.093746Z","level":"info","event":"Fetched 10 records for zip_code=91367, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:15.094842Z","level":"error","event":"Error processing 91367 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:15.493505Z","level":"info","event":"Fetched 10 records for zip_code=90063, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:15.494407Z","level":"error","event":"Error processing 90063 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:15.912947Z","level":"info","event":"Fetched 10 records for zip_code=90032, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:15.914141Z","level":"error","event":"Error processing 90032 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:16.326640Z","level":"info","event":"Fetched 10 records for zip_code=90012, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:16.328938Z","level":"error","event":"Error processing 90012 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:16.708173Z","level":"info","event":"Fetched 10 records for zip_code=90059, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:16.709164Z","level":"error","event":"Error processing 90059 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:17.147679Z","level":"info","event":"Fetched 10 records for zip_code=90062, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:17.148718Z","level":"error","event":"Error processing 90062 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:17.553573Z","level":"info","event":"Fetched 10 records for zip_code=90069, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:17.555872Z","level":"error","event":"Error processing 90069 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:17.974078Z","level":"info","event":"Fetched 10 records for zip_code=90016, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:17.975570Z","level":"error","event":"Error processing 90016 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:18.475909Z","level":"info","event":"Fetched 10 records for zip_code=90067, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:18.477925Z","level":"error","event":"Error processing 90067 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:18.987396Z","level":"info","event":"Fetched 10 records for zip_code=90044, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:18.988434Z","level":"error","event":"Error processing 90044 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:19.499355Z","level":"info","event":"Fetched 10 records for zip_code=90068, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:19.500273Z","level":"error","event":"Error processing 90068 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:19.939920Z","level":"info","event":"Fetched 10 records for zip_code=90036, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:19.941039Z","level":"error","event":"Error processing 90036 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:20.422031Z","level":"info","event":"Fetched 10 records for zip_code=90025, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:20.423433Z","level":"error","event":"Error processing 90025 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:20.828866Z","level":"info","event":"Fetched 10 records for zip_code=91364, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:20.830331Z","level":"error","event":"Error processing 91364 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:21.238534Z","level":"info","event":"Fetched 10 records for zip_code=90024, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:21.239904Z","level":"error","event":"Error processing 90024 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:21.630476Z","level":"info","event":"Fetched 10 records for zip_code=91606, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:21.631706Z","level":"error","event":"Error processing 91606 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:22.019071Z","level":"info","event":"Fetched 10 records for zip_code=90035, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:22.020243Z","level":"error","event":"Error processing 90035 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:22.468264Z","level":"info","event":"Fetched 10 records for zip_code=90031, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:22.470159Z","level":"error","event":"Error processing 90031 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:22.981794Z","level":"info","event":"Fetched 10 records for zip_code=90015, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:22.983717Z","level":"error","event":"Error processing 90015 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:23.493041Z","level":"info","event":"Fetched 10 records for zip_code=90047, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:23.493980Z","level":"error","event":"Error processing 90047 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:24.004285Z","level":"info","event":"Fetched 10 records for zip_code=90056, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:24.006729Z","level":"error","event":"Error processing 90056 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:24.428591Z","level":"info","event":"Fetched 10 records for zip_code=90041, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:24.430501Z","level":"error","event":"Error processing 90041 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:24.926175Z","level":"info","event":"Fetched 10 records for zip_code=91042, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:24.927187Z","level":"error","event":"Error processing 91042 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:25.335356Z","level":"info","event":"Fetched 10 records for zip_code=90019, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:25.337548Z","level":"error","event":"Error processing 90019 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:25.849598Z","level":"info","event":"Fetched 10 records for zip_code=90004, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:25.851627Z","level":"error","event":"Error processing 90004 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:26.288404Z","level":"info","event":"Fetched 10 records for zip_code=90232, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:26.289415Z","level":"error","event":"Error processing 90232 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:26.724346Z","level":"info","event":"Fetched 10 records for zip_code=90065, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:26.726751Z","level":"error","event":"Error processing 90065 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:27.183267Z","level":"info","event":"Fetched 10 records for zip_code=90026, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:27.185697Z","level":"error","event":"Error processing 90026 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:27.693509Z","level":"info","event":"Fetched 10 records for zip_code=90007, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:27.695485Z","level":"error","event":"Error processing 90007 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:28.170686Z","level":"info","event":"Fetched 10 records for zip_code=90014, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:28.173560Z","level":"error","event":"Error processing 90014 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:28.614299Z","level":"info","event":"Fetched 10 records for zip_code=90034, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:28.616275Z","level":"error","event":"Error processing 90034 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:29.128363Z","level":"info","event":"Fetched 10 records for zip_code=90043, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:29.129215Z","level":"error","event":"Error processing 90043 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:29.529028Z","level":"info","event":"Fetched 10 records for zip_code=90033, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:29.530041Z","level":"error","event":"Error processing 90033 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:29.943450Z","level":"info","event":"Fetched 10 records for zip_code=90003, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:29.944976Z","level":"error","event":"Error processing 90003 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:30.368503Z","level":"info","event":"Fetched 10 records for zip_code=90029, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:30.370600Z","level":"error","event":"Error processing 90029 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:30.866818Z","level":"info","event":"Fetched 10 records for zip_code=91403, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:30.867742Z","level":"error","event":"Error processing 91403 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:31.341660Z","level":"info","event":"Fetched 10 records for zip_code=90046, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:31.343253Z","level":"error","event":"Error processing 90046 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:31.779823Z","level":"info","event":"Fetched 10 records for zip_code=90008, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:31.780760Z","level":"error","event":"Error processing 90008 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:32.300872Z","level":"info","event":"Fetched 10 records for zip_code=90038, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:32.302353Z","level":"error","event":"Error processing 90038 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:32.708669Z","level":"info","event":"Fetched 10 records for zip_code=90061, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:32.710573Z","level":"error","event":"Error processing 90061 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:33.123680Z","level":"info","event":"Fetched 10 records for zip_code=90020, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:33.125379Z","level":"error","event":"Error processing 90020 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:33.532990Z","level":"info","event":"Fetched 10 records for zip_code=91602, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:33.534165Z","level":"error","event":"Error processing 91602 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:33.936940Z","level":"info","event":"Fetched 10 records for zip_code=90001, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:33.938320Z","level":"error","event":"Error processing 90001 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:34.349270Z","level":"info","event":"Fetched 10 records for zip_code=91335, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:34.350611Z","level":"error","event":"Error processing 91335 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:34.748435Z","level":"info","event":"Fetched 10 records for zip_code=90002, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:34.749878Z","level":"error","event":"Error processing 90002 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:35.270166Z","level":"info","event":"Fetched 10 records for zip_code=90066, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:35.271113Z","level":"error","event":"Error processing 90066 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:35.679262Z","level":"info","event":"Fetched 10 records for zip_code=90017, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:35.680453Z","level":"error","event":"Error processing 90017 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:36.192946Z","level":"info","event":"Fetched 10 records for zip_code=90006, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:36.195044Z","level":"error","event":"Error processing 90006 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:36.599856Z","level":"info","event":"Fetched 10 records for zip_code=90023, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:36.601550Z","level":"error","event":"Error processing 90023 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:37.015430Z","level":"info","event":"Fetched 10 records for zip_code=90018, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:37.016959Z","level":"error","event":"Error processing 90018 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:37.538288Z","level":"info","event":"Fetched 10 records for zip_code=90042, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:37.539287Z","level":"error","event":"Error processing 90042 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:37.995125Z","level":"info","event":"Fetched 10 records for zip_code=90064, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:37.996135Z","level":"error","event":"Error processing 90064 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:38.384797Z","level":"info","event":"Fetched 10 records for zip_code=90049, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:38.386377Z","level":"error","event":"Error processing 90049 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:38.760815Z","level":"info","event":"Fetched 10 records for zip_code=90022, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:38.761907Z","level":"error","event":"Error processing 90022 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:39.264748Z","level":"info","event":"Fetched 10 records for zip_code=90058, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:39.266404Z","level":"error","event":"Error processing 90058 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:39.776464Z","level":"info","event":"Fetched 10 records for zip_code=90013, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:39.777846Z","level":"error","event":"Error processing 90013 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:40.288355Z","level":"info","event":"Fetched 10 records for zip_code=90005, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:40.289543Z","level":"error","event":"Error processing 90005 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:40.797712Z","level":"info","event":"Fetched 10 records for zip_code=91356, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:40.798640Z","level":"error","event":"Error processing 91356 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:41.312631Z","level":"info","event":"Fetched 10 records for zip_code=90039, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:41.315646Z","level":"error","event":"Error processing 90039 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:41.691491Z","level":"info","event":"Fetched 10 records for zip_code=91605, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:41.692665Z","level":"error","event":"Error processing 91605 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:42.129583Z","level":"info","event":"Fetched 10 records for zip_code=90010, date=2025-10-09","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:42.130899Z","level":"error","event":"Error processing 90010 for 2025-10-09: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:42.131452Z","level":"info","event":"Processing date: 2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":296}
+{"timestamp":"2025-10-14T05:16:42.553324Z","level":"info","event":"Fetched 10 records for zip_code=90048, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:42.555245Z","level":"error","event":"Error processing 90048 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:43.159394Z","level":"info","event":"Fetched 10 records for zip_code=90027, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:43.161373Z","level":"error","event":"Error processing 90027 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:43.667370Z","level":"info","event":"Fetched 10 records for zip_code=90037, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:43.668615Z","level":"error","event":"Error processing 90037 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:44.148734Z","level":"info","event":"Fetched 10 records for zip_code=90057, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:44.150100Z","level":"error","event":"Error processing 90057 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:44.587579Z","level":"info","event":"Fetched 10 records for zip_code=90011, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:44.588770Z","level":"error","event":"Error processing 90011 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:45.002145Z","level":"info","event":"Fetched 10 records for zip_code=90028, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:45.003504Z","level":"error","event":"Error processing 90028 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:45.513813Z","level":"info","event":"Fetched 10 records for zip_code=90045, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:45.515146Z","level":"error","event":"Error processing 90045 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:45.975029Z","level":"info","event":"Fetched 10 records for zip_code=90021, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:45.976781Z","level":"error","event":"Error processing 90021 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:46.413662Z","level":"info","event":"Fetched 10 records for zip_code=91607, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:46.415650Z","level":"error","event":"Error processing 91607 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:46.827937Z","level":"info","event":"Fetched 10 records for zip_code=91367, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:46.829319Z","level":"error","event":"Error processing 91367 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:47.249675Z","level":"info","event":"Fetched 10 records for zip_code=90063, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:47.250817Z","level":"error","event":"Error processing 90063 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:47.769548Z","level":"info","event":"Fetched 10 records for zip_code=90032, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:47.771878Z","level":"error","event":"Error processing 90032 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:48.275700Z","level":"info","event":"Fetched 10 records for zip_code=90012, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:48.276756Z","level":"error","event":"Error processing 90012 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:48.891015Z","level":"info","event":"Fetched 10 records for zip_code=90059, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:48.892615Z","level":"error","event":"Error processing 90059 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:49.298564Z","level":"info","event":"Fetched 10 records for zip_code=90062, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:49.300722Z","level":"error","event":"Error processing 90062 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:49.812025Z","level":"info","event":"Fetched 10 records for zip_code=90069, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:49.825014Z","level":"error","event":"Server indicated the task shouldn't be running anymore. Terminating process","detail":{"detail":{"reason":"not_found","message":"Task Instance not found"}},"logger":"task"}
+{"timestamp":"2025-10-14T05:16:49.813535Z","level":"error","event":"Error processing 90069 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:50.329009Z","level":"info","event":"Fetched 10 records for zip_code=90016, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:50.330716Z","level":"error","event":"Error processing 90016 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:50.835841Z","level":"info","event":"Fetched 10 records for zip_code=90067, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:50.836756Z","level":"error","event":"Error processing 90067 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:51.249524Z","level":"info","event":"Fetched 10 records for zip_code=90044, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:51.250796Z","level":"error","event":"Error processing 90044 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:51.650549Z","level":"info","event":"Fetched 10 records for zip_code=90068, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:51.652189Z","level":"error","event":"Error processing 90068 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:52.063485Z","level":"info","event":"Fetched 10 records for zip_code=90036, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:52.065641Z","level":"error","event":"Error processing 90036 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:52.576824Z","level":"info","event":"Fetched 10 records for zip_code=90025, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:52.578198Z","level":"error","event":"Error processing 90025 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:53.089807Z","level":"info","event":"Fetched 10 records for zip_code=91364, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:53.091719Z","level":"error","event":"Error processing 91364 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:53.600881Z","level":"info","event":"Fetched 10 records for zip_code=90024, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:53.602327Z","level":"error","event":"Error processing 90024 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:54.002894Z","level":"info","event":"Fetched 10 records for zip_code=91606, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:54.005830Z","level":"error","event":"Error processing 91606 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:54.417221Z","level":"info","event":"Fetched 10 records for zip_code=90035, date=2025-10-08","logger":"root","filename":"air_quality_pipeline.py","lineno":243}
+{"timestamp":"2025-10-14T05:16:54.419209Z","level":"error","event":"Error processing 90035 for 2025-10-08: name 'cursor' is not defined","logger":"root","filename":"air_quality_pipeline.py","lineno":358}
+{"timestamp":"2025-10-14T05:16:54.846431Z","level":"error","event":"Task killed!","logger":"task"}

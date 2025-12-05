@@ -1,0 +1,15 @@
+{"timestamp":"2025-10-14T05:04:43.997702Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-10-14T05:04:43.998627Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/air_quality_pipeline.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-10-14T05:04:44.034404Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/air_quality_pipeline.py","lineno":14,"logger":"py.warnings"}
+{"timestamp":"2025-10-14T05:04:44.055832Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2025-10-14T05:04:44.056470Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2025-10-14T05:04:44.056710Z","level":"info","event":"Current task name:sync_zip_codes_to_supabase","logger":"task.stdout"}
+{"timestamp":"2025-10-14T05:04:44.056823Z","level":"info","event":"Dag name:air_quality_pipeline","logger":"task.stdout"}
+{"timestamp":"2025-10-14T05:04:46.291680Z","level":"info","event":"Connected to Supabase using Airflow connection 'supabase_db'","logger":"root","filename":"air_quality_pipeline.py","lineno":531}
+{"timestamp":"2025-10-14T05:04:46.494183Z","level":"info","event":"Pre-populating all Greater LA zip codes...","logger":"root","filename":"air_quality_pipeline.py","lineno":742}
+{"timestamp":"2025-10-14T05:05:07.694055Z","level":"info","event":"Pre-populated 285 zip codes","logger":"root","filename":"air_quality_pipeline.py","lineno":751}
+{"timestamp":"2025-10-14T05:05:07.701539Z","level":"info","event":"Successfully synced 0 zip codes to Supabase","logger":"root","filename":"air_quality_pipeline.py","lineno":779}
+{"timestamp":"2025-10-14T05:05:07.702384Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":218}
+{"timestamp":"2025-10-14T05:05:07.727247Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2025-10-14T05:05:07.727415Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2025-10-14T05:05:07.727590Z","level":"info","event":"Task operator:<Task(PythonOperator): sync_zip_codes_to_supabase>","logger":"task.stdout"}

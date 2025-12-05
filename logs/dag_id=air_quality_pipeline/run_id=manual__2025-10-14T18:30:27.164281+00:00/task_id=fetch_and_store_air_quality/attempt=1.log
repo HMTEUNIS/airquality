@@ -1,0 +1,871 @@
+{"timestamp":"2025-10-14T18:30:39.269056Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-10-14T18:30:39.269827Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/air_quality_pipeline.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-10-14T18:30:39.301043Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/air_quality_pipeline.py","lineno":13,"logger":"py.warnings"}
+{"timestamp":"2025-10-14T18:30:39.319808Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2025-10-14T18:30:39.320727Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2025-10-14T18:30:39.320873Z","level":"info","event":"Current task name:fetch_and_store_air_quality","logger":"task.stdout"}
+{"timestamp":"2025-10-14T18:30:39.320949Z","level":"info","event":"Dag name:air_quality_pipeline","logger":"task.stdout"}
+{"timestamp":"2025-10-14T18:30:39.338261Z","level":"info","event":"Processing 210 zip codes for air quality data","logger":"root","filename":"air_quality_pipeline.py","lineno":442}
+{"timestamp":"2025-10-14T18:30:39.339819Z","level":"info","event":"Processing date: 2025-10-13 (offset=1)","logger":"root","filename":"air_quality_pipeline.py","lineno":453}
+{"timestamp":"2025-10-14T18:30:39.339942Z","level":"info","event":"Fetching AirNow data for 90001 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:31:10.361766Z","level":"error","event":"API request failed for zip_code=90001, date=2025-10-13: HTTPSConnectionPool(host='www.airnowapi.org', port=443): Read timed out. (read timeout=30)","logger":"root","filename":"air_quality_pipeline.py","lineno":415}
+{"timestamp":"2025-10-14T18:31:10.362975Z","level":"info","event":"Fetching AirNow data for 90002 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:31:41.546037Z","level":"error","event":"API request failed for zip_code=90002, date=2025-10-13: HTTPSConnectionPool(host='www.airnowapi.org', port=443): Read timed out. (read timeout=30)","logger":"root","filename":"air_quality_pipeline.py","lineno":415}
+{"timestamp":"2025-10-14T18:31:41.563152Z","level":"info","event":"Fetching AirNow data for 90003 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:32:12.288695Z","level":"error","event":"API request failed for zip_code=90003, date=2025-10-13: HTTPSConnectionPool(host='www.airnowapi.org', port=443): Read timed out. (read timeout=30)","logger":"root","filename":"air_quality_pipeline.py","lineno":415}
+{"timestamp":"2025-10-14T18:32:12.288848Z","level":"info","event":"Fetching AirNow data for 90004 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:32:20.410269Z","level":"info","event":"Fetched 0 records for zip_code=90004, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:32:20.412263Z","level":"info","event":"Fetching AirNow data for 90005 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:32:50.815949Z","level":"error","event":"API request failed for zip_code=90005, date=2025-10-13: HTTPSConnectionPool(host='www.airnowapi.org', port=443): Read timed out. (read timeout=30)","logger":"root","filename":"air_quality_pipeline.py","lineno":415}
+{"timestamp":"2025-10-14T18:32:50.836077Z","level":"info","event":"Fetching AirNow data for 90006 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:32:58.553799Z","level":"info","event":"Fetched 0 records for zip_code=90006, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:32:58.655787Z","level":"info","event":"Fetching AirNow data for 90007 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:33:00.450775Z","level":"info","event":"Fetched 0 records for zip_code=90007, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:33:00.479856Z","level":"info","event":"Fetching AirNow data for 90008 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:33:02.088071Z","level":"info","event":"Fetched 0 records for zip_code=90008, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:33:02.119078Z","level":"info","event":"Fetching AirNow data for 90010 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:33:04.235017Z","level":"info","event":"Fetched 0 records for zip_code=90010, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:33:04.298533Z","level":"info","event":"Fetching AirNow data for 90011 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:33:35.545515Z","level":"error","event":"API request failed for zip_code=90011, date=2025-10-13: HTTPSConnectionPool(host='www.airnowapi.org', port=443): Read timed out. (read timeout=30)","logger":"root","filename":"air_quality_pipeline.py","lineno":415}
+{"timestamp":"2025-10-14T18:33:35.545756Z","level":"info","event":"Fetching AirNow data for 90012 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:33:36.180501Z","level":"info","event":"Fetched 0 records for zip_code=90012, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:33:36.183710Z","level":"info","event":"Fetching AirNow data for 90013 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:33:41.508132Z","level":"info","event":"Fetched 0 records for zip_code=90013, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:33:41.509507Z","level":"info","event":"Fetching AirNow data for 90014 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:33:42.120293Z","level":"info","event":"Fetched 0 records for zip_code=90014, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:33:42.121914Z","level":"info","event":"Fetching AirNow data for 90015 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:33:43.149746Z","level":"info","event":"Fetched 0 records for zip_code=90015, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:33:43.150810Z","level":"info","event":"Fetching AirNow data for 90016 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:33:44.371975Z","level":"info","event":"Fetched 0 records for zip_code=90016, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:33:44.373330Z","level":"info","event":"Fetching AirNow data for 90017 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:33:45.703830Z","level":"info","event":"Fetched 0 records for zip_code=90017, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:33:45.704623Z","level":"info","event":"Fetching AirNow data for 90018 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:33:50.800953Z","level":"info","event":"Fetched 0 records for zip_code=90018, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:33:50.802516Z","level":"info","event":"Fetching AirNow data for 90019 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:33:51.868297Z","level":"info","event":"Fetched 0 records for zip_code=90019, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:33:51.869716Z","level":"info","event":"Fetching AirNow data for 90020 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:33:52.279127Z","level":"info","event":"Fetched 0 records for zip_code=90020, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:33:52.281152Z","level":"info","event":"Fetching AirNow data for 90021 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:33:52.709048Z","level":"info","event":"Fetched 0 records for zip_code=90021, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:33:52.710542Z","level":"info","event":"Fetching AirNow data for 90022 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:33:53.179857Z","level":"info","event":"Fetched 0 records for zip_code=90022, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:33:53.182164Z","level":"info","event":"Fetching AirNow data for 90023 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:33:53.718173Z","level":"info","event":"Fetched 0 records for zip_code=90023, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:33:53.719666Z","level":"info","event":"Fetching AirNow data for 90024 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:33:54.509633Z","level":"info","event":"Fetched 0 records for zip_code=90024, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:33:54.511651Z","level":"info","event":"Fetching AirNow data for 90025 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:33:55.108421Z","level":"info","event":"Fetched 10 records for zip_code=90025, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:33:55.125016Z","level":"info","event":"Stored data for 90025 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":509}
+{"timestamp":"2025-10-14T18:34:03.127410Z","level":"info","event":"Fetching AirNow data for 90026 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:03.524270Z","level":"info","event":"Fetched 0 records for zip_code=90026, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:03.525685Z","level":"info","event":"Fetching AirNow data for 90027 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:04.032650Z","level":"info","event":"Fetched 0 records for zip_code=90027, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:04.034174Z","level":"info","event":"Fetching AirNow data for 90028 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:04.490496Z","level":"info","event":"Fetched 0 records for zip_code=90028, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:04.494532Z","level":"info","event":"Fetching AirNow data for 90029 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:04.860007Z","level":"info","event":"Fetched 0 records for zip_code=90029, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:04.863511Z","level":"info","event":"Fetching AirNow data for 90031 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:05.522472Z","level":"info","event":"Fetched 10 records for zip_code=90031, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:05.690027Z","level":"info","event":"Stored data for 90031 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":509}
+{"timestamp":"2025-10-14T18:34:13.696621Z","level":"info","event":"Fetching AirNow data for 90032 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:16.648121Z","level":"info","event":"Fetched 0 records for zip_code=90032, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:16.700866Z","level":"info","event":"Fetching AirNow data for 90033 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:18.464446Z","level":"info","event":"Fetched 0 records for zip_code=90033, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:18.481793Z","level":"info","event":"Fetching AirNow data for 90034 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:19.418679Z","level":"info","event":"Fetched 0 records for zip_code=90034, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:19.475787Z","level":"info","event":"Fetching AirNow data for 90035 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:21.335526Z","level":"info","event":"Fetched 0 records for zip_code=90035, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:21.369151Z","level":"info","event":"Fetching AirNow data for 90036 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:24.059061Z","level":"info","event":"Fetched 0 records for zip_code=90036, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:24.079155Z","level":"info","event":"Fetching AirNow data for 90037 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:25.901354Z","level":"info","event":"Fetched 0 records for zip_code=90037, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:25.932633Z","level":"info","event":"Fetching AirNow data for 90038 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:28.662924Z","level":"info","event":"Fetched 0 records for zip_code=90038, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:28.743657Z","level":"info","event":"Fetching AirNow data for 90039 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:31.630836Z","level":"info","event":"Fetched 0 records for zip_code=90039, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:31.696623Z","level":"info","event":"Fetching AirNow data for 90040 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:33.275677Z","level":"info","event":"Fetched 0 records for zip_code=90040, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:33.306997Z","level":"info","event":"Fetching AirNow data for 90041 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:34.402604Z","level":"info","event":"Fetched 0 records for zip_code=90041, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:34.454901Z","level":"info","event":"Fetching AirNow data for 90042 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:36.919148Z","level":"info","event":"Fetched 0 records for zip_code=90042, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:36.984595Z","level":"info","event":"Fetching AirNow data for 90043 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:37.658036Z","level":"info","event":"Fetched 0 records for zip_code=90043, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:37.677512Z","level":"info","event":"Fetching AirNow data for 90044 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:39.408009Z","level":"info","event":"Fetched 0 records for zip_code=90044, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:39.453621Z","level":"info","event":"Fetching AirNow data for 90045 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:41.488912Z","level":"info","event":"Fetched 0 records for zip_code=90045, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:41.522462Z","level":"info","event":"Fetching AirNow data for 90046 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:42.626834Z","level":"info","event":"Fetched 0 records for zip_code=90046, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:42.668214Z","level":"info","event":"Fetching AirNow data for 90047 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:44.170073Z","level":"info","event":"Fetched 0 records for zip_code=90047, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:44.180860Z","level":"info","event":"Fetching AirNow data for 90048 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:45.129010Z","level":"info","event":"Fetched 0 records for zip_code=90048, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:45.142126Z","level":"info","event":"Fetching AirNow data for 90049 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:47.465914Z","level":"info","event":"Fetched 10 records for zip_code=90049, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:47.538169Z","level":"info","event":"Stored data for 90049 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":509}
+{"timestamp":"2025-10-14T18:34:55.546962Z","level":"info","event":"Fetching AirNow data for 90056 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:34:58.045861Z","level":"info","event":"Fetched 0 records for zip_code=90056, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:34:58.112885Z","level":"info","event":"Fetching AirNow data for 90057 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:01.128048Z","level":"info","event":"Fetched 0 records for zip_code=90057, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:01.192134Z","level":"info","event":"Fetching AirNow data for 90058 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:03.836854Z","level":"info","event":"Fetched 0 records for zip_code=90058, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:03.884515Z","level":"info","event":"Fetching AirNow data for 90059 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:05.576510Z","level":"info","event":"Fetched 0 records for zip_code=90059, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:05.581537Z","level":"info","event":"Fetching AirNow data for 90061 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:06.020956Z","level":"info","event":"Fetched 0 records for zip_code=90061, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:06.024500Z","level":"info","event":"Fetching AirNow data for 90062 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:06.597542Z","level":"info","event":"Fetched 0 records for zip_code=90062, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:06.599918Z","level":"info","event":"Fetching AirNow data for 90063 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:07.110363Z","level":"info","event":"Fetched 0 records for zip_code=90063, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:07.112564Z","level":"info","event":"Fetching AirNow data for 90064 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:07.711428Z","level":"info","event":"Fetched 0 records for zip_code=90064, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:07.719037Z","level":"info","event":"Fetching AirNow data for 90065 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:08.341544Z","level":"info","event":"Fetched 0 records for zip_code=90065, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:08.345702Z","level":"info","event":"Fetching AirNow data for 90066 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:08.850818Z","level":"info","event":"Fetched 0 records for zip_code=90066, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:08.853484Z","level":"info","event":"Fetching AirNow data for 90067 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:09.670364Z","level":"info","event":"Fetched 0 records for zip_code=90067, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:09.675337Z","level":"info","event":"Fetching AirNow data for 90068 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:10.306792Z","level":"info","event":"Fetched 0 records for zip_code=90068, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:10.321790Z","level":"info","event":"Fetching AirNow data for 90069 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:11.026678Z","level":"info","event":"Fetched 0 records for zip_code=90069, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:11.036896Z","level":"info","event":"Fetching AirNow data for 90210 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:11.820942Z","level":"info","event":"Fetched 0 records for zip_code=90210, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:11.824589Z","level":"info","event":"Fetching AirNow data for 90211 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:12.339722Z","level":"info","event":"Fetched 0 records for zip_code=90211, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:12.342183Z","level":"info","event":"Fetching AirNow data for 90212 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:13.178661Z","level":"info","event":"Fetched 0 records for zip_code=90212, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:13.180359Z","level":"info","event":"Fetching AirNow data for 90230 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:13.674486Z","level":"info","event":"Fetched 0 records for zip_code=90230, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:13.676361Z","level":"info","event":"Fetching AirNow data for 90232 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:14.254982Z","level":"info","event":"Fetched 0 records for zip_code=90232, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:14.257894Z","level":"info","event":"Fetching AirNow data for 90245 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:15.096284Z","level":"info","event":"Fetched 0 records for zip_code=90245, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:15.097604Z","level":"info","event":"Fetching AirNow data for 90247 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:15.595763Z","level":"info","event":"Fetched 0 records for zip_code=90247, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:15.597877Z","level":"info","event":"Fetching AirNow data for 90248 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:16.326108Z","level":"info","event":"Fetched 0 records for zip_code=90248, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:16.327463Z","level":"info","event":"Fetching AirNow data for 90249 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:16.843514Z","level":"info","event":"Fetched 0 records for zip_code=90249, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:16.846477Z","level":"info","event":"Fetching AirNow data for 90250 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:17.321836Z","level":"info","event":"Fetched 0 records for zip_code=90250, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:17.324428Z","level":"info","event":"Fetching AirNow data for 90254 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:17.832302Z","level":"info","event":"Fetched 0 records for zip_code=90254, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:17.838233Z","level":"info","event":"Fetching AirNow data for 90255 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:18.378265Z","level":"info","event":"Fetched 0 records for zip_code=90255, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:18.381123Z","level":"info","event":"Fetching AirNow data for 90260 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:18.794084Z","level":"info","event":"Fetched 0 records for zip_code=90260, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:18.795549Z","level":"info","event":"Fetching AirNow data for 90262 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:19.247359Z","level":"info","event":"Fetched 10 records for zip_code=90262, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:19.264161Z","level":"info","event":"Stored data for 90262 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":509}
+{"timestamp":"2025-10-14T18:35:27.264489Z","level":"info","event":"Fetching AirNow data for 90263 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:27.721360Z","level":"info","event":"Fetched 0 records for zip_code=90263, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:27.722843Z","level":"info","event":"Fetching AirNow data for 90265 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:28.093492Z","level":"info","event":"Fetched 0 records for zip_code=90265, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:28.094890Z","level":"info","event":"Fetching AirNow data for 90266 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:28.473313Z","level":"info","event":"Fetched 0 records for zip_code=90266, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:28.474698Z","level":"info","event":"Fetching AirNow data for 90270 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:28.857991Z","level":"info","event":"Fetched 0 records for zip_code=90270, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:28.859397Z","level":"info","event":"Fetching AirNow data for 90272 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:29.215746Z","level":"info","event":"Fetched 0 records for zip_code=90272, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:29.217183Z","level":"info","event":"Fetching AirNow data for 90274 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:29.579842Z","level":"info","event":"Fetched 0 records for zip_code=90274, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:29.581306Z","level":"info","event":"Fetching AirNow data for 90275 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:29.969503Z","level":"info","event":"Fetched 0 records for zip_code=90275, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:29.971095Z","level":"info","event":"Fetching AirNow data for 90277 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:30.397674Z","level":"info","event":"Fetched 0 records for zip_code=90277, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:30.399788Z","level":"info","event":"Fetching AirNow data for 90278 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:30.760635Z","level":"info","event":"Fetched 0 records for zip_code=90278, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:30.761951Z","level":"info","event":"Fetching AirNow data for 90280 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:31.120112Z","level":"info","event":"Fetched 0 records for zip_code=90280, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:31.121965Z","level":"info","event":"Fetching AirNow data for 90290 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:31.490442Z","level":"info","event":"Fetched 0 records for zip_code=90290, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:31.491476Z","level":"info","event":"Fetching AirNow data for 90291 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:31.834901Z","level":"info","event":"Fetched 0 records for zip_code=90291, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:31.835995Z","level":"info","event":"Fetching AirNow data for 90292 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:32.186380Z","level":"info","event":"Fetched 0 records for zip_code=90292, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:32.187405Z","level":"info","event":"Fetching AirNow data for 90293 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:32.606443Z","level":"info","event":"Fetched 10 records for zip_code=90293, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:32.609714Z","level":"info","event":"Stored data for 90293 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":509}
+{"timestamp":"2025-10-14T18:35:40.610051Z","level":"info","event":"Fetching AirNow data for 91301 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:41.021134Z","level":"info","event":"Fetched 0 records for zip_code=91301, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:41.022848Z","level":"info","event":"Fetching AirNow data for 91302 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:41.404647Z","level":"info","event":"Fetched 0 records for zip_code=91302, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:41.407863Z","level":"info","event":"Fetching AirNow data for 91303 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:41.930398Z","level":"info","event":"Fetched 0 records for zip_code=91303, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:41.938861Z","level":"info","event":"Fetching AirNow data for 91304 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:42.785661Z","level":"info","event":"Fetched 0 records for zip_code=91304, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:42.830435Z","level":"info","event":"Fetching AirNow data for 91306 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:44.308516Z","level":"info","event":"Fetched 0 records for zip_code=91306, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:44.328736Z","level":"info","event":"Fetching AirNow data for 91307 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:45.908323Z","level":"info","event":"Fetched 0 records for zip_code=91307, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:45.925010Z","level":"info","event":"Fetching AirNow data for 91311 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:47.101964Z","level":"info","event":"Fetched 0 records for zip_code=91311, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:47.124306Z","level":"info","event":"Fetching AirNow data for 91316 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:48.748127Z","level":"info","event":"Fetched 0 records for zip_code=91316, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:48.887692Z","level":"info","event":"Fetching AirNow data for 91321 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:49.787310Z","level":"info","event":"Fetched 0 records for zip_code=91321, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:49.830580Z","level":"info","event":"Fetching AirNow data for 91324 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:52.378284Z","level":"info","event":"Fetched 0 records for zip_code=91324, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:52.404625Z","level":"info","event":"Fetching AirNow data for 91325 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:53.897122Z","level":"info","event":"Fetched 0 records for zip_code=91325, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:53.915980Z","level":"info","event":"Fetching AirNow data for 91326 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:54.958637Z","level":"info","event":"Fetched 0 records for zip_code=91326, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:55.016157Z","level":"info","event":"Fetching AirNow data for 91331 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:56.476326Z","level":"info","event":"Fetched 0 records for zip_code=91331, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:56.487299Z","level":"info","event":"Fetching AirNow data for 91335 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:35:57.887598Z","level":"info","event":"Fetched 10 records for zip_code=91335, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:35:57.989629Z","level":"info","event":"Stored data for 91335 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":509}
+{"timestamp":"2025-10-14T18:36:05.995047Z","level":"info","event":"Fetching AirNow data for 91340 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:06.812935Z","level":"info","event":"Fetched 0 records for zip_code=91340, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:06.859216Z","level":"info","event":"Fetching AirNow data for 91342 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:08.794629Z","level":"info","event":"Fetched 0 records for zip_code=91342, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:08.919002Z","level":"info","event":"Fetching AirNow data for 91343 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:09.942934Z","level":"info","event":"Fetched 0 records for zip_code=91343, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:09.969321Z","level":"info","event":"Fetching AirNow data for 91344 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:11.759748Z","level":"info","event":"Fetched 0 records for zip_code=91344, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:11.786332Z","level":"info","event":"Fetching AirNow data for 91345 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:13.326845Z","level":"info","event":"Fetched 0 records for zip_code=91345, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:13.388726Z","level":"info","event":"Fetching AirNow data for 91350 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:15.554896Z","level":"info","event":"Fetched 0 records for zip_code=91350, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:15.659950Z","level":"info","event":"Fetching AirNow data for 91351 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:17.485950Z","level":"info","event":"Fetched 0 records for zip_code=91351, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:17.530828Z","level":"info","event":"Fetching AirNow data for 91352 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:18.936786Z","level":"info","event":"Fetched 0 records for zip_code=91352, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:18.990770Z","level":"info","event":"Fetching AirNow data for 91354 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:21.146109Z","level":"info","event":"Fetched 0 records for zip_code=91354, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:21.189005Z","level":"info","event":"Fetching AirNow data for 91355 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:22.358376Z","level":"info","event":"Fetched 0 records for zip_code=91355, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:22.363900Z","level":"info","event":"Fetching AirNow data for 91356 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:24.475149Z","level":"info","event":"Fetched 0 records for zip_code=91356, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:24.518014Z","level":"info","event":"Fetching AirNow data for 91361 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:25.802240Z","level":"info","event":"Fetched 0 records for zip_code=91361, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:25.814981Z","level":"info","event":"Fetching AirNow data for 91364 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:27.321697Z","level":"info","event":"Fetched 0 records for zip_code=91364, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:27.358269Z","level":"info","event":"Fetching AirNow data for 91367 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:28.068059Z","level":"info","event":"Fetched 0 records for zip_code=91367, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:28.073464Z","level":"info","event":"Fetching AirNow data for 91381 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:29.590717Z","level":"info","event":"Fetched 0 records for zip_code=91381, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:29.623072Z","level":"info","event":"Fetching AirNow data for 91384 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:31.311785Z","level":"info","event":"Fetched 0 records for zip_code=91384, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:31.336089Z","level":"info","event":"Fetching AirNow data for 91387 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:32.630513Z","level":"info","event":"Fetched 0 records for zip_code=91387, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:32.654306Z","level":"info","event":"Fetching AirNow data for 91390 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:33.325908Z","level":"info","event":"Fetched 0 records for zip_code=91390, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:33.359263Z","level":"info","event":"Fetching AirNow data for 91201 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:35.156197Z","level":"info","event":"Fetched 0 records for zip_code=91201, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:35.181748Z","level":"info","event":"Fetching AirNow data for 91202 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:36.412627Z","level":"info","event":"Fetched 0 records for zip_code=91202, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:36.468489Z","level":"info","event":"Fetching AirNow data for 91203 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:37.932011Z","level":"info","event":"Fetched 0 records for zip_code=91203, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:37.968679Z","level":"info","event":"Fetching AirNow data for 91204 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:38.551710Z","level":"info","event":"Fetched 0 records for zip_code=91204, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:38.552969Z","level":"info","event":"Fetching AirNow data for 91205 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:38.961234Z","level":"info","event":"Fetched 0 records for zip_code=91205, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:38.963213Z","level":"info","event":"Fetching AirNow data for 91206 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:39.530148Z","level":"info","event":"Fetched 0 records for zip_code=91206, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:39.532123Z","level":"info","event":"Fetching AirNow data for 91207 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:40.097474Z","level":"info","event":"Fetched 0 records for zip_code=91207, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:40.100340Z","level":"info","event":"Fetching AirNow data for 91208 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:40.586554Z","level":"info","event":"Fetched 0 records for zip_code=91208, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:40.597604Z","level":"info","event":"Fetching AirNow data for 91210 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:41.147021Z","level":"info","event":"Fetched 0 records for zip_code=91210, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:41.148414Z","level":"info","event":"Fetching AirNow data for 91214 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:41.637091Z","level":"info","event":"Fetched 0 records for zip_code=91214, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:41.644804Z","level":"info","event":"Fetching AirNow data for 91101 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:42.198851Z","level":"info","event":"Fetched 0 records for zip_code=91101, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:42.200235Z","level":"info","event":"Fetching AirNow data for 91103 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:42.700336Z","level":"info","event":"Fetched 0 records for zip_code=91103, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:42.703034Z","level":"info","event":"Fetching AirNow data for 91104 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:43.151088Z","level":"info","event":"Fetched 0 records for zip_code=91104, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:43.155942Z","level":"info","event":"Fetching AirNow data for 91105 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:43.610630Z","level":"info","event":"Fetched 0 records for zip_code=91105, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:43.611988Z","level":"info","event":"Fetching AirNow data for 91106 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:44.064077Z","level":"info","event":"Fetched 0 records for zip_code=91106, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:44.066618Z","level":"info","event":"Fetching AirNow data for 91107 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:44.569702Z","level":"info","event":"Fetched 0 records for zip_code=91107, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:44.572003Z","level":"info","event":"Fetching AirNow data for 91108 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:45.007062Z","level":"info","event":"Fetched 0 records for zip_code=91108, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:45.009120Z","level":"info","event":"Fetching AirNow data for 90802 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:45.526206Z","level":"info","event":"Fetched 0 records for zip_code=90802, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:45.532660Z","level":"info","event":"Fetching AirNow data for 90803 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:46.023717Z","level":"info","event":"Fetched 0 records for zip_code=90803, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:46.025239Z","level":"info","event":"Fetching AirNow data for 90804 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:46.564336Z","level":"info","event":"Fetched 0 records for zip_code=90804, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:46.567260Z","level":"info","event":"Fetching AirNow data for 90805 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:46.997161Z","level":"info","event":"Fetched 0 records for zip_code=90805, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:47.001879Z","level":"info","event":"Fetching AirNow data for 90806 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:47.437843Z","level":"info","event":"Fetched 0 records for zip_code=90806, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:47.440156Z","level":"info","event":"Fetching AirNow data for 90807 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:47.974571Z","level":"info","event":"Fetched 10 records for zip_code=90807, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:47.980914Z","level":"info","event":"Stored data for 90807 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":509}
+{"timestamp":"2025-10-14T18:36:55.982371Z","level":"info","event":"Fetching AirNow data for 90808 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:56.390729Z","level":"info","event":"Fetched 0 records for zip_code=90808, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:56.392181Z","level":"info","event":"Fetching AirNow data for 90810 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:56.772848Z","level":"info","event":"Fetched 0 records for zip_code=90810, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:56.774285Z","level":"info","event":"Fetching AirNow data for 90813 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:57.143236Z","level":"info","event":"Fetched 0 records for zip_code=90813, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:57.144862Z","level":"info","event":"Fetching AirNow data for 90814 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:57.534554Z","level":"info","event":"Fetched 0 records for zip_code=90814, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:57.535557Z","level":"info","event":"Fetching AirNow data for 90815 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:57.897516Z","level":"info","event":"Fetched 0 records for zip_code=90815, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:57.898471Z","level":"info","event":"Fetching AirNow data for 90701 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:58.256256Z","level":"info","event":"Fetched 0 records for zip_code=90701, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:58.257095Z","level":"info","event":"Fetching AirNow data for 90703 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:58.597020Z","level":"info","event":"Fetched 0 records for zip_code=90703, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:58.597952Z","level":"info","event":"Fetching AirNow data for 90704 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:58.953394Z","level":"info","event":"Fetched 0 records for zip_code=90704, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:58.954268Z","level":"info","event":"Fetching AirNow data for 90706 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:59.289102Z","level":"info","event":"Fetched 0 records for zip_code=90706, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:59.289884Z","level":"info","event":"Fetching AirNow data for 90710 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:36:59.648957Z","level":"info","event":"Fetched 0 records for zip_code=90710, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:36:59.649809Z","level":"info","event":"Fetching AirNow data for 90712 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:00.158835Z","level":"info","event":"Fetched 0 records for zip_code=90712, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:00.159708Z","level":"info","event":"Fetching AirNow data for 90713 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:00.511169Z","level":"info","event":"Fetched 0 records for zip_code=90713, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:00.512040Z","level":"info","event":"Fetching AirNow data for 90715 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:00.882713Z","level":"info","event":"Fetched 0 records for zip_code=90715, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:00.884163Z","level":"info","event":"Fetching AirNow data for 90716 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:01.260828Z","level":"info","event":"Fetched 0 records for zip_code=90716, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:01.262255Z","level":"info","event":"Fetching AirNow data for 90717 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:01.628616Z","level":"info","event":"Fetched 0 records for zip_code=90717, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:01.630005Z","level":"info","event":"Fetching AirNow data for 90723 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:02.008184Z","level":"info","event":"Fetched 0 records for zip_code=90723, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:02.009609Z","level":"info","event":"Fetching AirNow data for 90731 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:02.396446Z","level":"info","event":"Fetched 0 records for zip_code=90731, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:02.398131Z","level":"info","event":"Fetching AirNow data for 90732 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:02.787454Z","level":"info","event":"Fetched 0 records for zip_code=90732, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:02.789153Z","level":"info","event":"Fetching AirNow data for 90744 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:03.171754Z","level":"info","event":"Fetched 0 records for zip_code=90744, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:03.172703Z","level":"info","event":"Fetching AirNow data for 90745 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:03.542732Z","level":"info","event":"Fetched 0 records for zip_code=90745, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:03.543809Z","level":"info","event":"Fetching AirNow data for 90746 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:03.907350Z","level":"info","event":"Fetched 0 records for zip_code=90746, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:03.908836Z","level":"info","event":"Fetching AirNow data for 90747 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:04.292010Z","level":"info","event":"Fetched 0 records for zip_code=90747, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:04.294103Z","level":"info","event":"Fetching AirNow data for 90631 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:04.656723Z","level":"info","event":"Fetched 0 records for zip_code=90631, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:04.657543Z","level":"info","event":"Fetching AirNow data for 91001 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:04.995421Z","level":"info","event":"Fetched 0 records for zip_code=91001, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:04.996433Z","level":"info","event":"Fetching AirNow data for 91006 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:05.346844Z","level":"info","event":"Fetched 0 records for zip_code=91006, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:05.348052Z","level":"info","event":"Fetching AirNow data for 91007 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:05.683395Z","level":"info","event":"Fetched 0 records for zip_code=91007, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:05.684177Z","level":"info","event":"Fetching AirNow data for 91010 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:06.034511Z","level":"info","event":"Fetched 0 records for zip_code=91010, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:06.035385Z","level":"info","event":"Fetching AirNow data for 91011 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:06.412429Z","level":"info","event":"Fetched 0 records for zip_code=91011, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:06.413297Z","level":"info","event":"Fetching AirNow data for 91016 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:06.774250Z","level":"info","event":"Fetched 0 records for zip_code=91016, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:06.775179Z","level":"info","event":"Fetching AirNow data for 91020 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:07.129262Z","level":"info","event":"Fetched 0 records for zip_code=91020, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:07.130000Z","level":"info","event":"Fetching AirNow data for 91024 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:07.502635Z","level":"info","event":"Fetched 0 records for zip_code=91024, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:07.503552Z","level":"info","event":"Fetching AirNow data for 91030 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:07.872393Z","level":"info","event":"Fetched 0 records for zip_code=91030, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:07.873678Z","level":"info","event":"Fetching AirNow data for 91040 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:08.210635Z","level":"info","event":"Fetched 0 records for zip_code=91040, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:08.211534Z","level":"info","event":"Fetching AirNow data for 91042 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:08.581104Z","level":"info","event":"Fetched 0 records for zip_code=91042, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:08.585183Z","level":"info","event":"Fetching AirNow data for 91702 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:09.066416Z","level":"info","event":"Fetched 10 records for zip_code=91702, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:09.072742Z","level":"info","event":"Stored data for 91702 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":509}
+{"timestamp":"2025-10-14T18:37:17.073727Z","level":"info","event":"Fetching AirNow data for 91706 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:18.647874Z","level":"info","event":"Fetched 0 records for zip_code=91706, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:18.685845Z","level":"info","event":"Fetching AirNow data for 91711 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:20.151779Z","level":"info","event":"Fetched 0 records for zip_code=91711, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:20.248697Z","level":"info","event":"Fetching AirNow data for 91722 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:21.513978Z","level":"info","event":"Fetched 0 records for zip_code=91722, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:21.596718Z","level":"info","event":"Fetching AirNow data for 91723 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:25.452372Z","level":"info","event":"Fetched 0 records for zip_code=91723, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:25.514491Z","level":"info","event":"Fetching AirNow data for 91724 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:28.116075Z","level":"info","event":"Fetched 0 records for zip_code=91724, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:28.146467Z","level":"info","event":"Fetching AirNow data for 91731 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:31.022308Z","level":"info","event":"Fetched 0 records for zip_code=91731, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:31.058736Z","level":"info","event":"Fetching AirNow data for 91732 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:32.190845Z","level":"info","event":"Fetched 0 records for zip_code=91732, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:32.244625Z","level":"info","event":"Fetching AirNow data for 91733 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:34.135946Z","level":"info","event":"Fetched 0 records for zip_code=91733, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:34.169597Z","level":"info","event":"Fetching AirNow data for 91740 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:35.148070Z","level":"info","event":"Fetched 0 records for zip_code=91740, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:35.176691Z","level":"info","event":"Fetching AirNow data for 91741 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:37.310942Z","level":"info","event":"Fetched 0 records for zip_code=91741, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:37.328459Z","level":"info","event":"Fetching AirNow data for 91744 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:38.862187Z","level":"info","event":"Fetched 0 records for zip_code=91744, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:38.900278Z","level":"info","event":"Fetching AirNow data for 91745 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:39.967569Z","level":"info","event":"Fetched 0 records for zip_code=91745, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:39.990855Z","level":"info","event":"Fetching AirNow data for 91746 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:41.677286Z","level":"info","event":"Fetched 0 records for zip_code=91746, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:41.693845Z","level":"info","event":"Fetching AirNow data for 91748 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:42.776033Z","level":"info","event":"Fetched 0 records for zip_code=91748, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:42.812725Z","level":"info","event":"Fetching AirNow data for 91750 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:44.025530Z","level":"info","event":"Fetched 0 records for zip_code=91750, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:44.073629Z","level":"info","event":"Fetching AirNow data for 91754 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:46.203368Z","level":"info","event":"Fetched 0 records for zip_code=91754, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:46.216765Z","level":"info","event":"Fetching AirNow data for 91755 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:47.296135Z","level":"info","event":"Fetched 0 records for zip_code=91755, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:47.304142Z","level":"info","event":"Fetching AirNow data for 91765 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:48.696047Z","level":"info","event":"Fetched 0 records for zip_code=91765, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:48.709108Z","level":"info","event":"Fetching AirNow data for 91766 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:51.599362Z","level":"info","event":"Fetched 0 records for zip_code=91766, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:51.614488Z","level":"info","event":"Fetching AirNow data for 91767 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:52.979098Z","level":"info","event":"Fetched 0 records for zip_code=91767, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:53.026075Z","level":"info","event":"Fetching AirNow data for 91768 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:54.934188Z","level":"info","event":"Fetched 0 records for zip_code=91768, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:55.056664Z","level":"info","event":"Fetching AirNow data for 91770 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:57.043056Z","level":"info","event":"Fetched 0 records for zip_code=91770, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:57.058803Z","level":"info","event":"Fetching AirNow data for 91773 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:58.277327Z","level":"info","event":"Fetched 0 records for zip_code=91773, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:58.310532Z","level":"info","event":"Fetching AirNow data for 91775 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:37:59.677423Z","level":"info","event":"Fetched 0 records for zip_code=91775, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:37:59.683768Z","level":"info","event":"Fetching AirNow data for 91776 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:01.440045Z","level":"info","event":"Fetched 0 records for zip_code=91776, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:01.565560Z","level":"info","event":"Fetching AirNow data for 91780 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:04.200866Z","level":"info","event":"Fetched 0 records for zip_code=91780, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:04.255740Z","level":"info","event":"Fetching AirNow data for 91789 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:05.333164Z","level":"info","event":"Fetched 0 records for zip_code=91789, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:05.417097Z","level":"info","event":"Fetching AirNow data for 91790 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:07.011143Z","level":"info","event":"Fetched 0 records for zip_code=91790, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:07.023569Z","level":"info","event":"Fetching AirNow data for 91791 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:07.636103Z","level":"info","event":"Fetched 0 records for zip_code=91791, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:07.645263Z","level":"info","event":"Fetching AirNow data for 91792 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:08.093153Z","level":"info","event":"Fetched 0 records for zip_code=91792, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:08.095975Z","level":"info","event":"Fetching AirNow data for 91801 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:08.689924Z","level":"info","event":"Fetched 0 records for zip_code=91801, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:08.693815Z","level":"info","event":"Fetching AirNow data for 91803 on 2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:09.210004Z","level":"info","event":"Fetched 0 records for zip_code=91803, date=2025-10-13","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:09.218950Z","level":"info","event":"Processing date: 2025-10-10 (offset=4)","logger":"root","filename":"air_quality_pipeline.py","lineno":453}
+{"timestamp":"2025-10-14T18:38:09.225653Z","level":"info","event":"Fetching AirNow data for 90001 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:09.768299Z","level":"info","event":"Fetched 0 records for zip_code=90001, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:09.775676Z","level":"info","event":"Fetching AirNow data for 90002 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:10.223028Z","level":"info","event":"Fetched 0 records for zip_code=90002, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:10.227529Z","level":"info","event":"Fetching AirNow data for 90003 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:10.685067Z","level":"info","event":"Fetched 0 records for zip_code=90003, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:10.687603Z","level":"info","event":"Fetching AirNow data for 90004 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:11.185021Z","level":"info","event":"Fetched 0 records for zip_code=90004, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:11.187393Z","level":"info","event":"Fetching AirNow data for 90005 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:11.678258Z","level":"info","event":"Fetched 0 records for zip_code=90005, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:11.683168Z","level":"info","event":"Fetching AirNow data for 90006 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:12.123541Z","level":"info","event":"Fetched 0 records for zip_code=90006, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:12.128042Z","level":"info","event":"Fetching AirNow data for 90007 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:12.515816Z","level":"info","event":"Fetched 0 records for zip_code=90007, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:12.517124Z","level":"info","event":"Fetching AirNow data for 90008 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:12.912779Z","level":"info","event":"Fetched 0 records for zip_code=90008, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:12.914876Z","level":"info","event":"Fetching AirNow data for 90010 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:13.350931Z","level":"info","event":"Fetched 0 records for zip_code=90010, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:13.353019Z","level":"info","event":"Fetching AirNow data for 90011 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:13.878114Z","level":"info","event":"Fetched 0 records for zip_code=90011, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:13.880704Z","level":"info","event":"Fetching AirNow data for 90012 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:14.328932Z","level":"info","event":"Fetched 0 records for zip_code=90012, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:14.330724Z","level":"info","event":"Fetching AirNow data for 90013 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:14.708350Z","level":"info","event":"Fetched 0 records for zip_code=90013, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:14.710382Z","level":"info","event":"Fetching AirNow data for 90014 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:15.100927Z","level":"info","event":"Fetched 0 records for zip_code=90014, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:15.102703Z","level":"info","event":"Fetching AirNow data for 90015 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:15.540260Z","level":"info","event":"Fetched 0 records for zip_code=90015, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:15.543986Z","level":"info","event":"Fetching AirNow data for 90016 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:15.969980Z","level":"info","event":"Fetched 0 records for zip_code=90016, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:15.973951Z","level":"info","event":"Fetching AirNow data for 90017 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:16.421650Z","level":"info","event":"Fetched 0 records for zip_code=90017, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:16.423127Z","level":"info","event":"Fetching AirNow data for 90018 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:16.864501Z","level":"info","event":"Fetched 0 records for zip_code=90018, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:16.866841Z","level":"info","event":"Fetching AirNow data for 90019 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:17.250370Z","level":"info","event":"Fetched 0 records for zip_code=90019, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:17.264485Z","level":"info","event":"Fetching AirNow data for 90020 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:17.642571Z","level":"info","event":"Fetched 0 records for zip_code=90020, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:17.644079Z","level":"info","event":"Fetching AirNow data for 90021 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:18.009256Z","level":"info","event":"Fetched 0 records for zip_code=90021, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:18.011065Z","level":"info","event":"Fetching AirNow data for 90022 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:18.431465Z","level":"info","event":"Fetched 0 records for zip_code=90022, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:18.433830Z","level":"info","event":"Fetching AirNow data for 90023 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:18.906948Z","level":"info","event":"Fetched 0 records for zip_code=90023, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:18.908959Z","level":"info","event":"Fetching AirNow data for 90024 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:19.308315Z","level":"info","event":"Fetched 0 records for zip_code=90024, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:19.310035Z","level":"info","event":"Fetching AirNow data for 90025 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:19.729851Z","level":"info","event":"Fetched 10 records for zip_code=90025, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:19.732794Z","level":"info","event":"Stored data for 90025 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":509}
+{"timestamp":"2025-10-14T18:38:27.733124Z","level":"info","event":"Fetching AirNow data for 90026 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:28.094539Z","level":"info","event":"Fetched 0 records for zip_code=90026, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:28.095342Z","level":"info","event":"Fetching AirNow data for 90027 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:28.464798Z","level":"info","event":"Fetched 0 records for zip_code=90027, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:28.465715Z","level":"info","event":"Fetching AirNow data for 90028 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:28.858897Z","level":"info","event":"Fetched 0 records for zip_code=90028, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:28.859952Z","level":"info","event":"Fetching AirNow data for 90029 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:29.210268Z","level":"info","event":"Fetched 0 records for zip_code=90029, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:29.211036Z","level":"info","event":"Fetching AirNow data for 90031 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:29.666323Z","level":"info","event":"Fetched 10 records for zip_code=90031, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:29.671270Z","level":"info","event":"Stored data for 90031 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":509}
+{"timestamp":"2025-10-14T18:38:37.671632Z","level":"info","event":"Fetching AirNow data for 90032 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:38.075033Z","level":"info","event":"Fetched 0 records for zip_code=90032, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:38.076907Z","level":"info","event":"Fetching AirNow data for 90033 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:38.457391Z","level":"info","event":"Fetched 0 records for zip_code=90033, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:38.458882Z","level":"info","event":"Fetching AirNow data for 90034 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:38.873981Z","level":"info","event":"Fetched 0 records for zip_code=90034, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:38.875504Z","level":"info","event":"Fetching AirNow data for 90035 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:39.270523Z","level":"info","event":"Fetched 0 records for zip_code=90035, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:39.272987Z","level":"info","event":"Fetching AirNow data for 90036 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:39.660695Z","level":"info","event":"Fetched 0 records for zip_code=90036, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:39.662215Z","level":"info","event":"Fetching AirNow data for 90037 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:40.031921Z","level":"info","event":"Fetched 0 records for zip_code=90037, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:40.033477Z","level":"info","event":"Fetching AirNow data for 90038 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:40.427937Z","level":"info","event":"Fetched 0 records for zip_code=90038, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:40.429646Z","level":"info","event":"Fetching AirNow data for 90039 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:40.781672Z","level":"info","event":"Fetched 0 records for zip_code=90039, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:40.783173Z","level":"info","event":"Fetching AirNow data for 90040 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:41.138350Z","level":"info","event":"Fetched 0 records for zip_code=90040, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:41.139813Z","level":"info","event":"Fetching AirNow data for 90041 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:41.517027Z","level":"info","event":"Fetched 0 records for zip_code=90041, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:41.518851Z","level":"info","event":"Fetching AirNow data for 90042 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:41.859063Z","level":"info","event":"Fetched 0 records for zip_code=90042, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:41.860474Z","level":"info","event":"Fetching AirNow data for 90043 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:42.197268Z","level":"info","event":"Fetched 0 records for zip_code=90043, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:42.198069Z","level":"info","event":"Fetching AirNow data for 90044 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:42.555410Z","level":"info","event":"Fetched 0 records for zip_code=90044, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:42.557315Z","level":"info","event":"Fetching AirNow data for 90045 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:42.947272Z","level":"info","event":"Fetched 0 records for zip_code=90045, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:42.951522Z","level":"info","event":"Fetching AirNow data for 90046 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:43.438463Z","level":"info","event":"Fetched 0 records for zip_code=90046, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:43.502953Z","level":"info","event":"Fetching AirNow data for 90047 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:44.568825Z","level":"info","event":"Fetched 0 records for zip_code=90047, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:44.622205Z","level":"info","event":"Fetching AirNow data for 90048 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:47.394377Z","level":"info","event":"Fetched 0 records for zip_code=90048, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:47.474721Z","level":"info","event":"Fetching AirNow data for 90049 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:38:51.167784Z","level":"info","event":"Fetched 10 records for zip_code=90049, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:38:51.556318Z","level":"info","event":"Stored data for 90049 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":509}
+{"timestamp":"2025-10-14T18:38:59.580186Z","level":"info","event":"Fetching AirNow data for 90056 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:02.452066Z","level":"info","event":"Fetched 0 records for zip_code=90056, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:02.500115Z","level":"info","event":"Fetching AirNow data for 90057 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:04.190803Z","level":"info","event":"Fetched 0 records for zip_code=90057, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:04.206085Z","level":"info","event":"Fetching AirNow data for 90058 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:05.374622Z","level":"info","event":"Fetched 0 records for zip_code=90058, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:05.407419Z","level":"info","event":"Fetching AirNow data for 90059 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:07.583113Z","level":"info","event":"Fetched 0 records for zip_code=90059, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:07.627053Z","level":"info","event":"Fetching AirNow data for 90061 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:09.693146Z","level":"info","event":"Fetched 0 records for zip_code=90061, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:09.717671Z","level":"info","event":"Fetching AirNow data for 90062 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:11.477585Z","level":"info","event":"Fetched 0 records for zip_code=90062, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:11.502143Z","level":"info","event":"Fetching AirNow data for 90063 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:12.459174Z","level":"info","event":"Fetched 0 records for zip_code=90063, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:12.481916Z","level":"info","event":"Fetching AirNow data for 90064 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:13.975823Z","level":"info","event":"Fetched 0 records for zip_code=90064, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:14.026109Z","level":"info","event":"Fetching AirNow data for 90065 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:15.537640Z","level":"info","event":"Fetched 0 records for zip_code=90065, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:15.565619Z","level":"info","event":"Fetching AirNow data for 90066 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:18.143728Z","level":"info","event":"Fetched 0 records for zip_code=90066, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:18.155500Z","level":"info","event":"Fetching AirNow data for 90067 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:19.665137Z","level":"info","event":"Fetched 0 records for zip_code=90067, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:19.696841Z","level":"info","event":"Fetching AirNow data for 90068 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:21.564056Z","level":"info","event":"Fetched 0 records for zip_code=90068, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:21.592856Z","level":"info","event":"Fetching AirNow data for 90069 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:22.923663Z","level":"info","event":"Fetched 0 records for zip_code=90069, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:22.937406Z","level":"info","event":"Fetching AirNow data for 90210 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:25.258460Z","level":"info","event":"Fetched 0 records for zip_code=90210, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:25.307902Z","level":"info","event":"Fetching AirNow data for 90211 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:28.628500Z","level":"info","event":"Fetched 0 records for zip_code=90211, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:28.634074Z","level":"info","event":"Fetching AirNow data for 90212 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:29.628122Z","level":"info","event":"Fetched 0 records for zip_code=90212, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:29.634193Z","level":"info","event":"Fetching AirNow data for 90230 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:31.350388Z","level":"info","event":"Fetched 0 records for zip_code=90230, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:31.364564Z","level":"info","event":"Fetching AirNow data for 90232 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:33.276689Z","level":"info","event":"Fetched 0 records for zip_code=90232, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:33.323836Z","level":"info","event":"Fetching AirNow data for 90245 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:33.914984Z","level":"info","event":"Fetched 0 records for zip_code=90245, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:33.917271Z","level":"info","event":"Fetching AirNow data for 90247 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:34.448526Z","level":"info","event":"Fetched 0 records for zip_code=90247, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:34.450971Z","level":"info","event":"Fetching AirNow data for 90248 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:35.009327Z","level":"info","event":"Fetched 0 records for zip_code=90248, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:35.011965Z","level":"info","event":"Fetching AirNow data for 90249 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:35.543861Z","level":"info","event":"Fetched 0 records for zip_code=90249, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:35.549677Z","level":"info","event":"Fetching AirNow data for 90250 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:35.922390Z","level":"info","event":"Fetched 0 records for zip_code=90250, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:35.927336Z","level":"info","event":"Fetching AirNow data for 90254 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:36.297573Z","level":"info","event":"Fetched 0 records for zip_code=90254, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:36.299885Z","level":"info","event":"Fetching AirNow data for 90255 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:36.676182Z","level":"info","event":"Fetched 0 records for zip_code=90255, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:36.677505Z","level":"info","event":"Fetching AirNow data for 90260 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:37.227709Z","level":"info","event":"Fetched 0 records for zip_code=90260, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:37.229780Z","level":"info","event":"Fetching AirNow data for 90262 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:37.653116Z","level":"info","event":"Fetched 10 records for zip_code=90262, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:37.669555Z","level":"info","event":"Stored data for 90262 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":509}
+{"timestamp":"2025-10-14T18:39:45.670181Z","level":"info","event":"Fetching AirNow data for 90263 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:46.050305Z","level":"info","event":"Fetched 0 records for zip_code=90263, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:46.051139Z","level":"info","event":"Fetching AirNow data for 90265 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:46.405670Z","level":"info","event":"Fetched 0 records for zip_code=90265, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:46.406584Z","level":"info","event":"Fetching AirNow data for 90266 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:46.753902Z","level":"info","event":"Fetched 0 records for zip_code=90266, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:46.754656Z","level":"info","event":"Fetching AirNow data for 90270 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:47.099102Z","level":"info","event":"Fetched 0 records for zip_code=90270, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:47.100400Z","level":"info","event":"Fetching AirNow data for 90272 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:47.475135Z","level":"info","event":"Fetched 0 records for zip_code=90272, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:47.476527Z","level":"info","event":"Fetching AirNow data for 90274 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:47.866967Z","level":"info","event":"Fetched 0 records for zip_code=90274, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:47.871285Z","level":"info","event":"Fetching AirNow data for 90275 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:48.250650Z","level":"info","event":"Fetched 0 records for zip_code=90275, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:48.252973Z","level":"info","event":"Fetching AirNow data for 90277 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:48.633905Z","level":"info","event":"Fetched 0 records for zip_code=90277, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:48.635382Z","level":"info","event":"Fetching AirNow data for 90278 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:49.044957Z","level":"info","event":"Fetched 0 records for zip_code=90278, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:49.049047Z","level":"info","event":"Fetching AirNow data for 90280 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:49.441150Z","level":"info","event":"Fetched 0 records for zip_code=90280, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:49.442999Z","level":"info","event":"Fetching AirNow data for 90290 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:49.854565Z","level":"info","event":"Fetched 0 records for zip_code=90290, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:49.856586Z","level":"info","event":"Fetching AirNow data for 90291 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:50.279346Z","level":"info","event":"Fetched 0 records for zip_code=90291, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:50.282606Z","level":"info","event":"Fetching AirNow data for 90292 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:50.662191Z","level":"info","event":"Fetched 0 records for zip_code=90292, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:50.663658Z","level":"info","event":"Fetching AirNow data for 90293 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:51.099799Z","level":"info","event":"Fetched 10 records for zip_code=90293, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:51.105270Z","level":"info","event":"Stored data for 90293 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":509}
+{"timestamp":"2025-10-14T18:39:59.105634Z","level":"info","event":"Fetching AirNow data for 91301 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:59.507967Z","level":"info","event":"Fetched 0 records for zip_code=91301, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:59.509862Z","level":"info","event":"Fetching AirNow data for 91302 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:39:59.898722Z","level":"info","event":"Fetched 0 records for zip_code=91302, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:39:59.900195Z","level":"info","event":"Fetching AirNow data for 91303 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:00.300397Z","level":"info","event":"Fetched 0 records for zip_code=91303, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:00.301646Z","level":"info","event":"Fetching AirNow data for 91304 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:00.683831Z","level":"info","event":"Fetched 0 records for zip_code=91304, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:00.684817Z","level":"info","event":"Fetching AirNow data for 91306 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:01.138282Z","level":"info","event":"Fetched 0 records for zip_code=91306, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:01.139342Z","level":"info","event":"Fetching AirNow data for 91307 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:01.500555Z","level":"info","event":"Fetched 0 records for zip_code=91307, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:01.501338Z","level":"info","event":"Fetching AirNow data for 91311 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:01.954830Z","level":"info","event":"Fetched 0 records for zip_code=91311, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:01.955825Z","level":"info","event":"Fetching AirNow data for 91316 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:02.467943Z","level":"info","event":"Fetched 0 records for zip_code=91316, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:02.471414Z","level":"info","event":"Fetching AirNow data for 91321 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:02.889459Z","level":"info","event":"Fetched 0 records for zip_code=91321, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:02.891831Z","level":"info","event":"Fetching AirNow data for 91324 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:03.344347Z","level":"info","event":"Fetched 0 records for zip_code=91324, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:03.347483Z","level":"info","event":"Fetching AirNow data for 91325 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:03.740805Z","level":"info","event":"Fetched 0 records for zip_code=91325, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:03.742718Z","level":"info","event":"Fetching AirNow data for 91326 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:04.129634Z","level":"info","event":"Fetched 0 records for zip_code=91326, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:04.133378Z","level":"info","event":"Fetching AirNow data for 91331 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:04.555882Z","level":"info","event":"Fetched 0 records for zip_code=91331, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:04.558191Z","level":"info","event":"Fetching AirNow data for 91335 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:05.131828Z","level":"info","event":"Fetched 10 records for zip_code=91335, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:05.137144Z","level":"info","event":"Stored data for 91335 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":509}
+{"timestamp":"2025-10-14T18:40:13.138950Z","level":"info","event":"Fetching AirNow data for 91340 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:14.862780Z","level":"info","event":"Fetched 0 records for zip_code=91340, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:14.876031Z","level":"info","event":"Fetching AirNow data for 91342 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:16.826132Z","level":"info","event":"Fetched 0 records for zip_code=91342, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:16.865026Z","level":"info","event":"Fetching AirNow data for 91343 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:19.140479Z","level":"info","event":"Fetched 0 records for zip_code=91343, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:19.235583Z","level":"info","event":"Fetching AirNow data for 91344 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:20.257195Z","level":"info","event":"Fetched 0 records for zip_code=91344, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:20.284195Z","level":"info","event":"Fetching AirNow data for 91345 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:21.633375Z","level":"info","event":"Fetched 0 records for zip_code=91345, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:21.662277Z","level":"info","event":"Fetching AirNow data for 91350 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:23.560575Z","level":"info","event":"Fetched 0 records for zip_code=91350, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:23.620178Z","level":"info","event":"Fetching AirNow data for 91351 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:24.910696Z","level":"info","event":"Fetched 0 records for zip_code=91351, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:24.931281Z","level":"info","event":"Fetching AirNow data for 91352 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:26.512798Z","level":"info","event":"Fetched 0 records for zip_code=91352, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:26.533633Z","level":"info","event":"Fetching AirNow data for 91354 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:27.993792Z","level":"info","event":"Fetched 0 records for zip_code=91354, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:28.026365Z","level":"info","event":"Fetching AirNow data for 91355 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:29.440614Z","level":"info","event":"Fetched 0 records for zip_code=91355, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:29.484971Z","level":"info","event":"Fetching AirNow data for 91356 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:31.024492Z","level":"info","event":"Fetched 0 records for zip_code=91356, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:31.042580Z","level":"info","event":"Fetching AirNow data for 91361 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:32.111851Z","level":"info","event":"Fetched 0 records for zip_code=91361, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:32.128422Z","level":"info","event":"Fetching AirNow data for 91364 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:33.291613Z","level":"info","event":"Fetched 0 records for zip_code=91364, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:33.298884Z","level":"info","event":"Fetching AirNow data for 91367 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:34.226749Z","level":"info","event":"Fetched 0 records for zip_code=91367, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:34.233399Z","level":"info","event":"Fetching AirNow data for 91381 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:35.613966Z","level":"info","event":"Fetched 0 records for zip_code=91381, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:35.638059Z","level":"info","event":"Fetching AirNow data for 91384 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:37.131614Z","level":"info","event":"Fetched 0 records for zip_code=91384, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:37.141842Z","level":"info","event":"Fetching AirNow data for 91387 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:38.521871Z","level":"info","event":"Fetched 0 records for zip_code=91387, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:38.534377Z","level":"info","event":"Fetching AirNow data for 91390 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:40.463745Z","level":"info","event":"Fetched 0 records for zip_code=91390, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:40.498871Z","level":"info","event":"Fetching AirNow data for 91201 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:41.920933Z","level":"info","event":"Fetched 0 records for zip_code=91201, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:41.933559Z","level":"info","event":"Fetching AirNow data for 91202 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:42.944600Z","level":"info","event":"Fetched 0 records for zip_code=91202, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:42.993661Z","level":"info","event":"Fetching AirNow data for 91203 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:45.329007Z","level":"info","event":"Fetched 0 records for zip_code=91203, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:45.338859Z","level":"info","event":"Fetching AirNow data for 91204 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:46.724831Z","level":"info","event":"Fetched 0 records for zip_code=91204, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:46.739442Z","level":"info","event":"Fetching AirNow data for 91205 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:47.976659Z","level":"info","event":"Fetched 0 records for zip_code=91205, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:48.026706Z","level":"info","event":"Fetching AirNow data for 91206 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:49.862259Z","level":"info","event":"Fetched 0 records for zip_code=91206, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:49.882070Z","level":"info","event":"Fetching AirNow data for 91207 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:51.324413Z","level":"info","event":"Fetched 0 records for zip_code=91207, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:51.362536Z","level":"info","event":"Fetching AirNow data for 91208 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:53.092693Z","level":"info","event":"Fetched 0 records for zip_code=91208, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:53.121260Z","level":"info","event":"Fetching AirNow data for 91210 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:55.024601Z","level":"info","event":"Fetched 0 records for zip_code=91210, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:55.058587Z","level":"info","event":"Fetching AirNow data for 91214 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:56.627579Z","level":"info","event":"Fetched 0 records for zip_code=91214, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:56.675171Z","level":"info","event":"Fetching AirNow data for 91101 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:40:59.131066Z","level":"info","event":"Fetched 0 records for zip_code=91101, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:40:59.184124Z","level":"info","event":"Fetching AirNow data for 91103 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:01.254252Z","level":"info","event":"Fetched 0 records for zip_code=91103, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:01.284690Z","level":"info","event":"Fetching AirNow data for 91104 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:03.005908Z","level":"info","event":"Fetched 0 records for zip_code=91104, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:03.021818Z","level":"info","event":"Fetching AirNow data for 91105 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:04.320882Z","level":"info","event":"Fetched 0 records for zip_code=91105, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:04.361631Z","level":"info","event":"Fetching AirNow data for 91106 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:06.326792Z","level":"info","event":"Fetched 0 records for zip_code=91106, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:06.416753Z","level":"info","event":"Fetching AirNow data for 91107 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:08.067420Z","level":"info","event":"Fetched 0 records for zip_code=91107, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:08.124275Z","level":"info","event":"Fetching AirNow data for 91108 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:09.550374Z","level":"info","event":"Fetched 0 records for zip_code=91108, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:09.601500Z","level":"info","event":"Fetching AirNow data for 90802 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:10.321661Z","level":"info","event":"Fetched 0 records for zip_code=90802, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:10.328114Z","level":"info","event":"Fetching AirNow data for 90803 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:12.626958Z","level":"info","event":"Fetched 0 records for zip_code=90803, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:12.628286Z","level":"info","event":"Fetching AirNow data for 90804 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:13.246547Z","level":"info","event":"Fetched 0 records for zip_code=90804, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:13.252705Z","level":"info","event":"Fetching AirNow data for 90805 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:13.732915Z","level":"info","event":"Fetched 0 records for zip_code=90805, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:13.734165Z","level":"info","event":"Fetching AirNow data for 90806 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:14.211660Z","level":"info","event":"Fetched 0 records for zip_code=90806, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:14.216565Z","level":"info","event":"Fetching AirNow data for 90807 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:14.879749Z","level":"info","event":"Fetched 10 records for zip_code=90807, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:14.906043Z","level":"info","event":"Stored data for 90807 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":509}
+{"timestamp":"2025-10-14T18:41:22.910287Z","level":"info","event":"Fetching AirNow data for 90808 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:23.595560Z","level":"info","event":"Fetched 0 records for zip_code=90808, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:23.598991Z","level":"info","event":"Fetching AirNow data for 90810 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:24.085598Z","level":"info","event":"Fetched 0 records for zip_code=90810, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:24.087057Z","level":"info","event":"Fetching AirNow data for 90813 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:24.574955Z","level":"info","event":"Fetched 0 records for zip_code=90813, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:24.577328Z","level":"info","event":"Fetching AirNow data for 90814 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:24.994302Z","level":"info","event":"Fetched 0 records for zip_code=90814, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:25.004895Z","level":"info","event":"Fetching AirNow data for 90815 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:25.484416Z","level":"info","event":"Fetched 0 records for zip_code=90815, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:25.485855Z","level":"info","event":"Fetching AirNow data for 90701 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:25.846057Z","level":"info","event":"Fetched 0 records for zip_code=90701, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:25.847787Z","level":"info","event":"Fetching AirNow data for 90703 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:26.267339Z","level":"info","event":"Fetched 0 records for zip_code=90703, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:26.269562Z","level":"info","event":"Fetching AirNow data for 90704 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:26.668444Z","level":"info","event":"Fetched 0 records for zip_code=90704, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:26.671609Z","level":"info","event":"Fetching AirNow data for 90706 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:27.050256Z","level":"info","event":"Fetched 0 records for zip_code=90706, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:27.051723Z","level":"info","event":"Fetching AirNow data for 90710 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:27.478985Z","level":"info","event":"Fetched 0 records for zip_code=90710, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:27.481400Z","level":"info","event":"Fetching AirNow data for 90712 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:27.907392Z","level":"info","event":"Fetched 0 records for zip_code=90712, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:27.909307Z","level":"info","event":"Fetching AirNow data for 90713 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:28.270878Z","level":"info","event":"Fetched 0 records for zip_code=90713, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:28.273054Z","level":"info","event":"Fetching AirNow data for 90715 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:28.662075Z","level":"info","event":"Fetched 0 records for zip_code=90715, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:28.664731Z","level":"info","event":"Fetching AirNow data for 90716 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:29.057787Z","level":"info","event":"Fetched 0 records for zip_code=90716, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:29.061475Z","level":"info","event":"Fetching AirNow data for 90717 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:29.454566Z","level":"info","event":"Fetched 0 records for zip_code=90717, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:29.455752Z","level":"info","event":"Fetching AirNow data for 90723 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:29.867231Z","level":"info","event":"Fetched 0 records for zip_code=90723, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:29.868396Z","level":"info","event":"Fetching AirNow data for 90731 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:30.201207Z","level":"info","event":"Fetched 0 records for zip_code=90731, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:30.202187Z","level":"info","event":"Fetching AirNow data for 90732 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:30.563060Z","level":"info","event":"Fetched 0 records for zip_code=90732, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:30.564454Z","level":"info","event":"Fetching AirNow data for 90744 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:30.920994Z","level":"info","event":"Fetched 0 records for zip_code=90744, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:30.921960Z","level":"info","event":"Fetching AirNow data for 90745 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:31.285885Z","level":"info","event":"Fetched 0 records for zip_code=90745, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:31.287389Z","level":"info","event":"Fetching AirNow data for 90746 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:31.644306Z","level":"info","event":"Fetched 0 records for zip_code=90746, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:31.645137Z","level":"info","event":"Fetching AirNow data for 90747 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:32.011068Z","level":"info","event":"Fetched 0 records for zip_code=90747, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:32.011991Z","level":"info","event":"Fetching AirNow data for 90631 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:32.364977Z","level":"info","event":"Fetched 0 records for zip_code=90631, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:32.365809Z","level":"info","event":"Fetching AirNow data for 91001 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:32.747331Z","level":"info","event":"Fetched 0 records for zip_code=91001, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:32.748849Z","level":"info","event":"Fetching AirNow data for 91006 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:33.136838Z","level":"info","event":"Fetched 0 records for zip_code=91006, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:33.141722Z","level":"info","event":"Fetching AirNow data for 91007 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:33.528276Z","level":"info","event":"Fetched 0 records for zip_code=91007, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:33.531769Z","level":"info","event":"Fetching AirNow data for 91010 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:33.924577Z","level":"info","event":"Fetched 0 records for zip_code=91010, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:33.926981Z","level":"info","event":"Fetching AirNow data for 91011 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:34.337708Z","level":"info","event":"Fetched 0 records for zip_code=91011, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:34.338967Z","level":"info","event":"Fetching AirNow data for 91016 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:34.712911Z","level":"info","event":"Fetched 0 records for zip_code=91016, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:34.716186Z","level":"info","event":"Fetching AirNow data for 91020 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:35.103495Z","level":"info","event":"Fetched 0 records for zip_code=91020, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:35.105180Z","level":"info","event":"Fetching AirNow data for 91024 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:35.500800Z","level":"info","event":"Fetched 0 records for zip_code=91024, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:35.504643Z","level":"info","event":"Fetching AirNow data for 91030 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:35.918493Z","level":"info","event":"Fetched 0 records for zip_code=91030, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:35.919890Z","level":"info","event":"Fetching AirNow data for 91040 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:36.338275Z","level":"info","event":"Fetched 0 records for zip_code=91040, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:36.340095Z","level":"info","event":"Fetching AirNow data for 91042 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:36.737318Z","level":"info","event":"Fetched 0 records for zip_code=91042, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:36.739208Z","level":"info","event":"Fetching AirNow data for 91702 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:37.206727Z","level":"info","event":"Fetched 10 records for zip_code=91702, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:37.216914Z","level":"info","event":"Stored data for 91702 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":509}
+{"timestamp":"2025-10-14T18:41:45.218454Z","level":"info","event":"Fetching AirNow data for 91706 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:45.618061Z","level":"info","event":"Fetched 0 records for zip_code=91706, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:45.619112Z","level":"info","event":"Fetching AirNow data for 91711 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:45.997969Z","level":"info","event":"Fetched 0 records for zip_code=91711, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:45.999010Z","level":"info","event":"Fetching AirNow data for 91722 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:46.362234Z","level":"info","event":"Fetched 0 records for zip_code=91722, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:46.363109Z","level":"info","event":"Fetching AirNow data for 91723 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:46.722494Z","level":"info","event":"Fetched 0 records for zip_code=91723, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:46.723631Z","level":"info","event":"Fetching AirNow data for 91724 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:47.060744Z","level":"info","event":"Fetched 0 records for zip_code=91724, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:47.061717Z","level":"info","event":"Fetching AirNow data for 91731 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:47.419414Z","level":"info","event":"Fetched 0 records for zip_code=91731, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:47.420308Z","level":"info","event":"Fetching AirNow data for 91732 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:47.803972Z","level":"info","event":"Fetched 0 records for zip_code=91732, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:47.804944Z","level":"info","event":"Fetching AirNow data for 91733 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:48.156515Z","level":"info","event":"Fetched 0 records for zip_code=91733, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:48.158531Z","level":"info","event":"Fetching AirNow data for 91740 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:48.574774Z","level":"info","event":"Fetched 0 records for zip_code=91740, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:48.576523Z","level":"info","event":"Fetching AirNow data for 91741 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:49.087404Z","level":"info","event":"Fetched 0 records for zip_code=91741, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:49.088883Z","level":"info","event":"Fetching AirNow data for 91744 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:49.519414Z","level":"info","event":"Fetched 0 records for zip_code=91744, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:49.527729Z","level":"info","event":"Fetching AirNow data for 91745 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:50.253086Z","level":"info","event":"Fetched 0 records for zip_code=91745, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:50.278532Z","level":"info","event":"Fetching AirNow data for 91746 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:51.979011Z","level":"info","event":"Fetched 0 records for zip_code=91746, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:52.047003Z","level":"info","event":"Fetching AirNow data for 91748 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:53.433628Z","level":"info","event":"Fetched 0 records for zip_code=91748, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:53.456196Z","level":"info","event":"Fetching AirNow data for 91750 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:54.800301Z","level":"info","event":"Fetched 0 records for zip_code=91750, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:54.825158Z","level":"info","event":"Fetching AirNow data for 91754 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:56.463893Z","level":"info","event":"Fetched 0 records for zip_code=91754, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:56.509575Z","level":"info","event":"Fetching AirNow data for 91755 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:57.361103Z","level":"info","event":"Fetched 0 records for zip_code=91755, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:57.380754Z","level":"info","event":"Fetching AirNow data for 91765 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:41:59.834700Z","level":"info","event":"Fetched 0 records for zip_code=91765, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:41:59.894626Z","level":"info","event":"Fetching AirNow data for 91766 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:42:01.974813Z","level":"info","event":"Fetched 0 records for zip_code=91766, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:42:01.991065Z","level":"info","event":"Fetching AirNow data for 91767 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:42:03.556147Z","level":"info","event":"Fetched 0 records for zip_code=91767, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:42:03.579704Z","level":"info","event":"Fetching AirNow data for 91768 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:42:05.731715Z","level":"info","event":"Fetched 0 records for zip_code=91768, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:42:05.771933Z","level":"info","event":"Fetching AirNow data for 91770 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:42:09.000521Z","level":"info","event":"Fetched 0 records for zip_code=91770, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:42:09.037032Z","level":"info","event":"Fetching AirNow data for 91773 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:42:12.219977Z","level":"info","event":"Fetched 0 records for zip_code=91773, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:42:12.302607Z","level":"info","event":"Fetching AirNow data for 91775 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:42:13.169036Z","level":"info","event":"Fetched 0 records for zip_code=91775, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:42:13.209770Z","level":"info","event":"Fetching AirNow data for 91776 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:42:14.898415Z","level":"info","event":"Fetched 0 records for zip_code=91776, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:42:14.915048Z","level":"info","event":"Fetching AirNow data for 91780 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:42:15.929684Z","level":"info","event":"Fetched 0 records for zip_code=91780, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:42:15.981962Z","level":"info","event":"Fetching AirNow data for 91789 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:42:17.706684Z","level":"info","event":"Fetched 0 records for zip_code=91789, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:42:17.746877Z","level":"info","event":"Fetching AirNow data for 91790 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:42:20.131079Z","level":"info","event":"Fetched 0 records for zip_code=91790, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:42:20.186791Z","level":"info","event":"Fetching AirNow data for 91791 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:42:21.848027Z","level":"info","event":"Fetched 0 records for zip_code=91791, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:42:21.855398Z","level":"info","event":"Fetching AirNow data for 91792 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:42:23.657552Z","level":"info","event":"Fetched 0 records for zip_code=91792, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:42:23.689641Z","level":"info","event":"Fetching AirNow data for 91801 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:42:25.606951Z","level":"info","event":"Fetched 0 records for zip_code=91801, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:42:25.636920Z","level":"info","event":"Fetching AirNow data for 91803 on 2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":403}
+{"timestamp":"2025-10-14T18:42:27.036039Z","level":"info","event":"Fetched 0 records for zip_code=91803, date=2025-10-10","logger":"root","filename":"air_quality_pipeline.py","lineno":411}
+{"timestamp":"2025-10-14T18:42:27.106204Z","level":"info","event":"Air quality data collection complete. Total records: 160, Failed: 404","logger":"root","filename":"air_quality_pipeline.py","lineno":524}
+{"timestamp":"2025-10-14T18:42:27.302566Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":218}
+{"timestamp":"2025-10-14T18:42:28.445597Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2025-10-14T18:42:28.447325Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2025-10-14T18:42:28.465413Z","level":"info","event":"Task operator:<Task(PythonOperator): fetch_and_store_air_quality>","logger":"task.stdout"}

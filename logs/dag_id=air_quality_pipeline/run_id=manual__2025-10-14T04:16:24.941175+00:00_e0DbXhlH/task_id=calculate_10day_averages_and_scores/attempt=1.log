@@ -1,0 +1,13 @@
+{"timestamp":"2025-10-14T04:22:53.169100Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-10-14T04:22:53.171004Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/air_quality_pipeline.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-10-14T04:22:53.228661Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/air_quality_pipeline.py","lineno":14,"logger":"py.warnings"}
+{"timestamp":"2025-10-14T04:22:53.249655Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2025-10-14T04:22:53.249829Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2025-10-14T04:22:53.249973Z","level":"info","event":"Current task name:calculate_10day_averages_and_scores","logger":"task.stdout"}
+{"timestamp":"2025-10-14T04:22:53.250060Z","level":"info","event":"Dag name:air_quality_pipeline","logger":"task.stdout"}
+{"timestamp":"2025-10-14T04:22:53.252749Z","level":"info","event":"No logical_date found, using current date: 2025-10-14 04:22:53.252579","logger":"root","filename":"air_quality_pipeline.py","lineno":356}
+{"timestamp":"2025-10-14T04:22:53.275089Z","level":"info","event":"Calculated 10-day averages and scores for 0 zip codes","logger":"root","filename":"air_quality_pipeline.py","lineno":420}
+{"timestamp":"2025-10-14T04:22:53.275644Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":218}
+{"timestamp":"2025-10-14T04:22:53.290004Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2025-10-14T04:22:53.290182Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2025-10-14T04:22:53.290313Z","level":"info","event":"Task operator:<Task(PythonOperator): calculate_10day_averages_and_scores>","logger":"task.stdout"}
